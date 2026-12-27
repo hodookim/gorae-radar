@@ -1,0 +1,6032 @@
+{
+  "schema_version": "1.0",
+  "captured_at": "2026-12-27T05:35:53.136Z",
+  "captured_at_ms": 1798349753136,
+  "data_source": {
+    "name": "Hyperliquid public leaderboard and Info API",
+    "provider": "Hyperliquid",
+    "leaderboard_url": "https://stats-data.hyperliquid.xyz/Mainnet/leaderboard",
+    "info_api_url": "https://api.hyperliquid.xyz/info",
+    "radar_source": "vercel_lightweight_hyperliquid"
+  },
+  "capture_parameters": {
+    "top": 12,
+    "pool": 36,
+    "scan_limit": 24,
+    "min_score": 45,
+    "lookback_hours": 6
+  },
+  "observation": {
+    "scanned_candidates": 24,
+    "position_wallets": 12,
+    "candidate_cache_refreshed": true,
+    "cached": false,
+    "stale": false
+  },
+  "wallets": [
+    {
+      "rank": 1,
+      "candidate": {
+        "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+        "label": "0xe867fbda",
+        "short_address": "0xe867fb...50c78e",
+        "score": 80,
+        "account_value": 76572594.016867,
+        "day_pnl": 558243.806504,
+        "week_pnl": 3635986.675637,
+        "month_pnl": 7310148.206221,
+        "month_roi": 0.1055427385,
+        "insider_suspicion_score": 56,
+        "insider_reasons": [
+          "월간 수익 $7.3M",
+          "주간 수익 $3.6M",
+          "월간 ROI +10.6%",
+          "단일 종목 비중 100%",
+          "숏 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $7.3M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 12,
+            "evidence": "주간 수익 $3.6M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 4,
+            "evidence": "월간 ROI +10.6%"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "숏 방향 비중 100%"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #1",
+        "radar_tags": [
+          "의심 점수 56",
+          "월간 수익 $7.3M",
+          "주간 수익 $3.6M",
+          "월간 ROI +10.6%",
+          "단일 종목 비중 100%",
+          "숏 방향 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 56/100. 월간 수익 $7.3M, 주간 수익 $3.6M, 월간 ROI +10.6%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0xe867fbda",
+          "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+          "short_address": "0xe867fb...50c78e",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 80,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xe867fbda",
+            "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+            "coin": "XMR",
+            "side": "SHORT",
+            "size": -500,
+            "entry_price": 400,
+            "current_price": 390.057,
+            "position_value": 195028.5,
+            "unrealized_pnl": 4971.5,
+            "roe_pct": 12.428749999999999,
+            "liquidation_price": 32159.1356846818,
+            "margin_used": 39005.7,
+            "leverage": 5
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 2,
+      "candidate": {
+        "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+        "label": "0x77375a8c",
+        "short_address": "0x77375a...f5bf66",
+        "score": 80,
+        "account_value": 46921349.444834,
+        "day_pnl": 326848.355213,
+        "week_pnl": 1336908.49913,
+        "month_pnl": 2247513.721066,
+        "month_roi": 0.0503091714,
+        "insider_suspicion_score": 34,
+        "insider_reasons": [
+          "월간 수익 $2.2M",
+          "주간 수익 $1.3M",
+          "총 포지션 $15.6M",
+          "숏 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 8,
+            "evidence": "월간 수익 $2.2M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.3M"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 5,
+            "evidence": "총 포지션 $15.6M"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "숏 방향 비중 100%"
+          }
+        ],
+        "radar_label": "물린 고래 · #2",
+        "radar_tags": [
+          "의심 점수 34",
+          "월간 수익 $2.2M",
+          "주간 수익 $1.3M",
+          "총 포지션 $15.6M",
+          "숏 방향 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 34/100. 월간 수익 $2.2M, 주간 수익 $1.3M, 총 포지션 $15.6M. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x77375a8c",
+          "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+          "short_address": "0x77375a...f5bf66",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 80,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x77375a8c",
+            "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+            "coin": "AAVE",
+            "side": "SHORT",
+            "size": -92830.83,
+            "entry_price": 93.2739,
+            "current_price": 94.468,
+            "position_value": 8769542.84844,
+            "unrealized_pnl": -110841.99753,
+            "roe_pct": -12.801227279999999,
+            "liquidation_price": 318.9613969863,
+            "margin_used": 876954.284844,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x77375a8c",
+            "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+            "coin": "XMR",
+            "side": "SHORT",
+            "size": -17455.908,
+            "entry_price": 351.177,
+            "current_price": 390.057,
+            "position_value": 6808799.106756,
+            "unrealized_pnl": -678670.921036,
+            "roe_pct": -55.355361300000006,
+            "liquidation_price": 1554.6731887821,
+            "margin_used": 1361759.821351,
+            "leverage": 5
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 3,
+      "candidate": {
+        "address": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+        "label": "0x3f35bbc7",
+        "short_address": "0x3f35bb...b33fcd",
+        "score": 80,
+        "account_value": 6528508.143742,
+        "day_pnl": 181990.180488,
+        "week_pnl": 1336031.689326,
+        "month_pnl": 3402060.160423,
+        "month_roi": 1.4341491761,
+        "insider_suspicion_score": 88,
+        "insider_reasons": [
+          "월간 수익 $3.4M",
+          "주간 수익 $1.3M",
+          "월간 ROI +143.4%",
+          "총 포지션 $28.1M",
+          "단일 종목 비중 100%",
+          "최대 레버리지 40x",
+          "롱 방향 비중 100%",
+          "현재 미실현 수익 $2.7M"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $3.4M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.3M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 10,
+            "evidence": "월간 ROI +143.4%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 10,
+            "evidence": "총 포지션 $28.1M"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 14,
+            "evidence": "최대 레버리지 40x"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "롱 방향 비중 100%"
+          },
+          {
+            "code": "OPEN_POSITION_PROFIT",
+            "points": 6,
+            "evidence": "현재 미실현 수익 $2.7M"
+          }
+        ],
+        "radar_label": "내부자 의심 후보 · #3",
+        "radar_tags": [
+          "의심 점수 88",
+          "월간 수익 $3.4M",
+          "주간 수익 $1.3M",
+          "월간 ROI +143.4%",
+          "총 포지션 $28.1M",
+          "단일 종목 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 88/100. 월간 수익 $3.4M, 주간 수익 $1.3M, 월간 ROI +143.4%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x3f35bbc7",
+          "address": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+          "short_address": "0x3f35bb...b33fcd",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 80,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x3f35bbc7",
+            "address": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 570.31813,
+            "entry_price": 44497.1,
+            "current_price": 49228,
+            "position_value": 28075620.90364,
+            "unrealized_pnl": 2698104.602523,
+            "roe_pct": 425.27480948000004,
+            "liquidation_price": 38244.9142457812,
+            "margin_used": 701890.522591,
+            "leverage": 40
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 4,
+      "candidate": {
+        "address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+        "label": "0xb8ebd6ed",
+        "short_address": "0xb8ebd6...270f94",
+        "score": 80,
+        "account_value": 20774117.325364,
+        "day_pnl": 229666.14896,
+        "week_pnl": 1094548.814216,
+        "month_pnl": 1951576.1367779998,
+        "month_roi": 0.1036823777,
+        "insider_suspicion_score": 48,
+        "insider_reasons": [
+          "월간 수익 $2.0M",
+          "주간 수익 $1.1M",
+          "월간 ROI +10.4%",
+          "단일 종목 비중 100%",
+          "롱 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 8,
+            "evidence": "월간 수익 $2.0M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.1M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 4,
+            "evidence": "월간 ROI +10.4%"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "롱 방향 비중 100%"
+          }
+        ],
+        "radar_label": "한 종목 몰빵형 · #4",
+        "radar_tags": [
+          "의심 점수 48",
+          "월간 수익 $2.0M",
+          "주간 수익 $1.1M",
+          "월간 ROI +10.4%",
+          "단일 종목 비중 100%",
+          "롱 방향 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 48/100. 월간 수익 $2.0M, 주간 수익 $1.1M, 월간 ROI +10.4%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0xb8ebd6ed",
+          "address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+          "short_address": "0xb8ebd6...270f94",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 80,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xb8ebd6ed",
+            "address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+            "coin": "HYPE",
+            "side": "LONG",
+            "size": 18079.55,
+            "entry_price": 62.6198,
+            "current_price": 69.212,
+            "position_value": 1251321.8146,
+            "unrealized_pnl": 119182.4239,
+            "roe_pct": 105.27186394,
+            "liquidation_price": 55.3162151374,
+            "margin_used": 125132.18146,
+            "leverage": 10
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 5,
+      "candidate": {
+        "address": "0x156115e100141e9330620c253225cc5ee598a31a",
+        "label": "0x156115e1",
+        "short_address": "0x156115...98a31a",
+        "score": 80,
+        "account_value": 32643213.863847,
+        "day_pnl": 258106.253423,
+        "week_pnl": 1920750.932287,
+        "month_pnl": 2117149.357359,
+        "month_roi": 0.0687920756,
+        "insider_suspicion_score": 58,
+        "insider_reasons": [
+          "월간 수익 $2.1M",
+          "주간 수익 $1.9M",
+          "단일 종목 비중 100%",
+          "최대 레버리지 40x",
+          "롱 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 8,
+            "evidence": "월간 수익 $2.1M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.9M"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 14,
+            "evidence": "최대 레버리지 40x"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "롱 방향 비중 100%"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #5",
+        "radar_tags": [
+          "의심 점수 58",
+          "월간 수익 $2.1M",
+          "주간 수익 $1.9M",
+          "단일 종목 비중 100%",
+          "최대 레버리지 40x",
+          "롱 방향 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 58/100. 월간 수익 $2.1M, 주간 수익 $1.9M, 단일 종목 비중 100%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x156115e1",
+          "address": "0x156115e100141e9330620c253225cc5ee598a31a",
+          "short_address": "0x156115...98a31a",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 80,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x156115e1",
+            "address": "0x156115e100141e9330620c253225cc5ee598a31a",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 0.00001,
+            "entry_price": 46536.8,
+            "current_price": 49227.99999999999,
+            "position_value": 0.49228,
+            "unrealized_pnl": 0.026912,
+            "roe_pct": 231.31801069,
+            "liquidation_price": null,
+            "margin_used": 0.012307,
+            "leverage": 40
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 8,
+      "candidate": {
+        "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "label": "0x8af700ba",
+        "short_address": "0x8af700...1efa05",
+        "score": 76.45433704502,
+        "account_value": 26937736.738531,
+        "day_pnl": 54899.044062,
+        "week_pnl": 648221.631941,
+        "month_pnl": 3990035.900127,
+        "month_roi": 0.1427674371,
+        "insider_suspicion_score": 55,
+        "insider_reasons": [
+          "월간 수익 $4.0M",
+          "주간 수익 $648K",
+          "월간 ROI +14.3%",
+          "총 포지션 $25.0M",
+          "최대 레버리지 40x",
+          "현재 미실현 수익 $6.1M"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $4.0M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 5,
+            "evidence": "주간 수익 $648K"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 4,
+            "evidence": "월간 ROI +14.3%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 10,
+            "evidence": "총 포지션 $25.0M"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 14,
+            "evidence": "최대 레버리지 40x"
+          },
+          {
+            "code": "OPEN_POSITION_PROFIT",
+            "points": 10,
+            "evidence": "현재 미실현 수익 $6.1M"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #8",
+        "radar_tags": [
+          "의심 점수 55",
+          "월간 수익 $4.0M",
+          "주간 수익 $648K",
+          "월간 ROI +14.3%",
+          "총 포지션 $25.0M",
+          "최대 레버리지 40x"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 55/100. 월간 수익 $4.0M, 주간 수익 $648K, 월간 ROI +14.3%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x8af700ba",
+          "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+          "short_address": "0x8af700...1efa05",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 76.45433704502,
+        "verdict": "HOT",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 15,
+            "entry_price": 49813.3,
+            "current_price": 49228,
+            "position_value": 738420,
+            "unrealized_pnl": -8780,
+            "roe_pct": -47.00214133,
+            "liquidation_price": null,
+            "margin_used": 18460.5,
+            "leverage": 40
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "ETH",
+            "side": "LONG",
+            "size": 5347.4459,
+            "entry_price": 1320.27,
+            "current_price": 1578.5000000000002,
+            "position_value": 8440943.35315,
+            "unrealized_pnl": 1380860.118486,
+            "roe_pct": 488.96736504,
+            "liquidation_price": null,
+            "margin_used": 337637.734126,
+            "leverage": 25
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "SOL",
+            "side": "LONG",
+            "size": 7812.5,
+            "entry_price": 56.2934,
+            "current_price": 59.936,
+            "position_value": 468250,
+            "unrealized_pnl": 28457.06716,
+            "roe_pct": 129.41120712,
+            "liquidation_price": null,
+            "margin_used": 23412.5,
+            "leverage": 20
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "AVAX",
+            "side": "SHORT",
+            "size": -12091.83,
+            "entry_price": 42.1163,
+            "current_price": 5.726000000000001,
+            "position_value": 69237.81858,
+            "unrealized_pnl": 440026.49227,
+            "roe_pct": 864.04345032,
+            "liquidation_price": 1508.696191856,
+            "margin_used": 6923.781858,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "SUI",
+            "side": "SHORT",
+            "size": -63739.9,
+            "entry_price": 2.31644,
+            "current_price": 0.56629,
+            "position_value": 36095.267971,
+            "unrealized_pnl": 111554.885781,
+            "roe_pct": 755.53518196,
+            "liquidation_price": 278.8998591334,
+            "margin_used": 3609.526797,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "KPEPE",
+            "side": "SHORT",
+            "size": -96500000,
+            "entry_price": 0.007044,
+            "current_price": 0.003772,
+            "position_value": 363998,
+            "unrealized_pnl": 315812.749137,
+            "roe_pct": 464.55980512,
+            "liquidation_price": 0.1876160815,
+            "margin_used": 36399.8,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "CRV",
+            "side": "SHORT",
+            "size": -441827.7,
+            "entry_price": 0.32045,
+            "current_price": 0.13736,
+            "position_value": 60689.452872,
+            "unrealized_pnl": 80896.678904,
+            "roe_pct": 571.36018824,
+            "liquidation_price": 40.2909172876,
+            "margin_used": 6068.945287,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "LINK",
+            "side": "SHORT",
+            "size": -69261.2,
+            "entry_price": 14.08033,
+            "current_price": 7.784400000000001,
+            "position_value": 539156.88528,
+            "unrealized_pnl": 436063.867517,
+            "roe_pct": 447.14375311000003,
+            "liquidation_price": 263.9300322328,
+            "margin_used": 53915.688528,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "XRP",
+            "side": "SHORT",
+            "size": -696000,
+            "entry_price": 1.493915,
+            "current_price": 0.80237,
+            "position_value": 558449.52,
+            "unrealized_pnl": 481315.4956,
+            "roe_pct": 925.81590721,
+            "liquidation_price": 26.9139505388,
+            "margin_used": 27922.476,
+            "leverage": 20
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "AAVE",
+            "side": "SHORT",
+            "size": -9133.75,
+            "entry_price": 131.4882,
+            "current_price": 94.468,
+            "position_value": 862847.095,
+            "unrealized_pnl": 338133.6516,
+            "roe_pct": 281.54793702,
+            "liquidation_price": 2036.8195930702,
+            "margin_used": 86284.7095,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "KSHIB",
+            "side": "SHORT",
+            "size": -12000000,
+            "entry_price": 0.015504,
+            "current_price": 0.003144,
+            "position_value": 37728,
+            "unrealized_pnl": 148328.179476,
+            "roe_pct": 797.22253727,
+            "liquidation_price": 1.4255769664,
+            "margin_used": 3772.8,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "UNI",
+            "side": "SHORT",
+            "size": -61310.7,
+            "entry_price": 9.1886,
+            "current_price": 4.518800000000001,
+            "position_value": 277050.79116,
+            "unrealized_pnl": 286308.70686,
+            "roe_pct": 508.21670331,
+            "liquidation_price": 293.8802632226,
+            "margin_used": 27705.079116,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "ADA",
+            "side": "SHORT",
+            "size": -1086001,
+            "entry_price": 0.709813,
+            "current_price": 0.12635000000000002,
+            "position_value": 137216.22635,
+            "unrealized_pnl": 633642.138928,
+            "roe_pct": 821.99554091,
+            "liquidation_price": 16.4623882386,
+            "margin_used": 13721.622635,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "PENDLE",
+            "side": "SHORT",
+            "size": -155378,
+            "entry_price": 5.502951,
+            "current_price": 0.9556299999999999,
+            "position_value": 148483.87814,
+            "unrealized_pnl": 706553.64376,
+            "roe_pct": 413.17113323,
+            "liquidation_price": 115.1349466549,
+            "margin_used": 29696.775628,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "NEAR",
+            "side": "SHORT",
+            "size": -48872.7,
+            "entry_price": 3.29351,
+            "current_price": 2.2310000000000003,
+            "position_value": 109034.9937,
+            "unrealized_pnl": 51928.170082,
+            "roe_pct": 322.60902968,
+            "liquidation_price": 365.2343508115,
+            "margin_used": 10903.49937,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "FIL",
+            "side": "SHORT",
+            "size": -143000,
+            "entry_price": 3.18908,
+            "current_price": 0.43629,
+            "position_value": 62389.47,
+            "unrealized_pnl": 393649.552378,
+            "roe_pct": 431.59634709,
+            "liquidation_price": 118.8596946813,
+            "margin_used": 12477.894,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "ONDO",
+            "side": "LONG",
+            "size": 961270,
+            "entry_price": 0.150216,
+            "current_price": 0.15225000000000002,
+            "position_value": 146353.3575,
+            "unrealized_pnl": 1954.49935,
+            "roe_pct": 13.53542109,
+            "liquidation_price": null,
+            "margin_used": 14635.33575,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "STRK",
+            "side": "SHORT",
+            "size": -4500000,
+            "entry_price": 0.13637,
+            "current_price": 0.06313,
+            "position_value": 284085,
+            "unrealized_pnl": 329609.884498,
+            "roe_pct": 268.54540654,
+            "liquidation_price": 3.8263626376,
+            "margin_used": 56817,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "GRASS",
+            "side": "SHORT",
+            "size": -238431.2,
+            "entry_price": 2.86895,
+            "current_price": 0.30517,
+            "position_value": 72762.049304,
+            "unrealized_pnl": 611286.865106,
+            "roe_pct": 268.0891025,
+            "liquidation_price": 71.3300479079,
+            "margin_used": 24254.016434,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": -31602.78,
+            "entry_price": 82.7053,
+            "current_price": 69.212,
+            "position_value": 2187291.60936,
+            "unrealized_pnl": 426425.997041,
+            "roe_pct": 48.94476695,
+            "liquidation_price": 630.5852039778,
+            "margin_used": 729097.20312,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0x8af700ba",
+            "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": -11595.74,
+            "entry_price": 713.1943,
+            "current_price": 808.9,
+            "position_value": 9379794.086,
+            "unrealized_pnl": -1109777.5792,
+            "roe_pct": -67.0964549,
+            "liquidation_price": 2310.9415688759,
+            "margin_used": 1875958.8172,
+            "leverage": 5
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 10,
+      "candidate": {
+        "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+        "label": "0xdf6097a9",
+        "short_address": "0xdf6097...f5d3c7",
+        "score": 73.0566311657,
+        "account_value": 5380261.358656,
+        "day_pnl": 10566.311657,
+        "week_pnl": 855318.809709,
+        "month_pnl": 4126146.193882,
+        "month_roi": 9.5437653036,
+        "insider_suspicion_score": 60,
+        "insider_reasons": [
+          "월간 수익 $4.1M",
+          "주간 수익 $855K",
+          "월간 ROI +954.4%",
+          "총 포지션 $5.7M",
+          "단일 종목 비중 100%",
+          "숏 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $4.1M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 5,
+            "evidence": "주간 수익 $855K"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 10,
+            "evidence": "월간 ROI +954.4%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 5,
+            "evidence": "총 포지션 $5.7M"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "숏 방향 비중 100%"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #10",
+        "radar_tags": [
+          "의심 점수 60",
+          "월간 수익 $4.1M",
+          "주간 수익 $855K",
+          "월간 ROI +954.4%",
+          "총 포지션 $5.7M",
+          "단일 종목 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 60/100. 월간 수익 $4.1M, 주간 수익 $855K, 월간 ROI +954.4%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0xdf6097a9",
+          "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+          "short_address": "0xdf6097...f5d3c7",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 73.0566311657,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xdf6097a9",
+            "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": -7000,
+            "entry_price": 789.5164,
+            "current_price": 808.9,
+            "position_value": 5662300,
+            "unrealized_pnl": -135684.880878,
+            "roe_pct": -17.18582072,
+            "liquidation_price": 1444.5146942105,
+            "margin_used": 808900,
+            "leverage": 7
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 13,
+      "candidate": {
+        "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "label": "NMTD -Thank you Jeff",
+        "short_address": "0xf51763...5cc032",
+        "score": 72,
+        "account_value": 13452934.73344,
+        "day_pnl": -62792.706564,
+        "week_pnl": 2067113.985805,
+        "month_pnl": 5967792.716102,
+        "month_roi": 0.5899222935,
+        "insider_suspicion_score": 60,
+        "insider_reasons": [
+          "월간 수익 $6.0M",
+          "주간 수익 $2.1M",
+          "월간 ROI +59.0%",
+          "총 포지션 $112.6M",
+          "최대 레버리지 40x"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $6.0M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $2.1M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 10,
+            "evidence": "월간 ROI +59.0%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 16,
+            "evidence": "총 포지션 $112.6M"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 14,
+            "evidence": "최대 레버리지 40x"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · NMTD -Thank you Jeff",
+        "radar_tags": [
+          "의심 점수 60",
+          "월간 수익 $6.0M",
+          "주간 수익 $2.1M",
+          "월간 ROI +59.0%",
+          "총 포지션 $112.6M",
+          "최대 레버리지 40x"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 60/100. 월간 수익 $6.0M, 주간 수익 $2.1M, 월간 ROI +59.0%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "NMTD -Thank you Jeff",
+          "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+          "short_address": "0xf51763...5cc032",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 72,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 1007.1294,
+            "entry_price": 49445.7,
+            "current_price": 49228,
+            "position_value": 49578966.1032,
+            "unrealized_pnl": -219328.385853,
+            "roe_pct": -17.61734116,
+            "liquidation_price": 41183.6503313067,
+            "margin_used": 1239474.15258,
+            "leverage": 40
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "ETH",
+            "side": "SHORT",
+            "size": -15537.8583,
+            "entry_price": 1564.01,
+            "current_price": 1578.5,
+            "position_value": 24526509.32655,
+            "unrealized_pnl": -225028.342636,
+            "roe_pct": -23.149653179999998,
+            "liquidation_price": 2083.3030731261,
+            "margin_used": 981060.373062,
+            "leverage": 25
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "SOL",
+            "side": "SHORT",
+            "size": -162660.44,
+            "entry_price": 53.7339,
+            "current_price": 59.936,
+            "position_value": 9749216.13184,
+            "unrealized_pnl": -1008834.812938,
+            "roe_pct": -230.84457670999998,
+            "liquidation_price": 107.9212222094,
+            "margin_used": 487460.806592,
+            "leverage": 20
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "LTC",
+            "side": "SHORT",
+            "size": -10106.28,
+            "entry_price": 35.9297,
+            "current_price": 41.806,
+            "position_value": 422503.14168,
+            "unrealized_pnl": -59386.815375,
+            "roe_pct": -163.54763219,
+            "liquidation_price": 795.738895664,
+            "margin_used": 42250.314168,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "SUI",
+            "side": "SHORT",
+            "size": -904977.4,
+            "entry_price": 0.55415,
+            "current_price": 0.56629,
+            "position_value": 512479.651846,
+            "unrealized_pnl": -10978.140126,
+            "roe_pct": -21.89054244,
+            "liquidation_price": 8.9857896967,
+            "margin_used": 51247.965184,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "STX",
+            "side": "LONG",
+            "size": 1621927.8,
+            "entry_price": 0.24042,
+            "current_price": 0.18172000000000002,
+            "position_value": 294736.719816,
+            "unrealized_pnl": -95216.10943,
+            "roe_pct": -122.08670163,
+            "liquidation_price": null,
+            "margin_used": 58947.343963,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "BLUR",
+            "side": "LONG",
+            "size": 7811803,
+            "entry_price": 0.012766,
+            "current_price": 0.00279,
+            "position_value": 21794.93037,
+            "unrealized_pnl": -77931.324319,
+            "roe_pct": -234.43572976999997,
+            "liquidation_price": null,
+            "margin_used": 7264.97679,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "ENA",
+            "side": "SHORT",
+            "size": -1878868,
+            "entry_price": 0.099385,
+            "current_price": 0.12847,
+            "position_value": 241378.17196,
+            "unrealized_pnl": -54646.87578,
+            "roe_pct": -292.64979625,
+            "liquidation_price": 4.1838144653,
+            "margin_used": 24137.817196,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "NOT",
+            "side": "LONG",
+            "size": 249340933,
+            "entry_price": 0.000469,
+            "current_price": 0.00029,
+            "position_value": 72308.87057,
+            "unrealized_pnl": -44823.691921,
+            "roe_pct": -114.80247072,
+            "liquidation_price": null,
+            "margin_used": 24102.956856,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "PURR",
+            "side": "LONG",
+            "size": 20743115,
+            "entry_price": 0.065089,
+            "current_price": 0.075602,
+            "position_value": 1568220.98023,
+            "unrealized_pnl": 218055.435416,
+            "roe_pct": 48.450822110000004,
+            "liquidation_price": null,
+            "margin_used": 522740.326743,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "HYPE",
+            "side": "LONG",
+            "size": 285601.32,
+            "entry_price": 61.9602,
+            "current_price": 69.212,
+            "position_value": 19767038.55984,
+            "unrealized_pnl": 2071116.398236,
+            "roe_pct": 117.03919011999999,
+            "liquidation_price": 39.7250738043,
+            "margin_used": 1976703.855984,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "PAXG",
+            "side": "LONG",
+            "size": 116.814,
+            "entry_price": 4280.291,
+            "current_price": 3615.948,
+            "position_value": 422393.349672,
+            "unrealized_pnl": -77604.595928,
+            "roe_pct": -155.20982958,
+            "liquidation_price": null,
+            "margin_used": 42239.334967,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "XPL",
+            "side": "LONG",
+            "size": 20193433,
+            "entry_price": 0.064095,
+            "current_price": 0.024182,
+            "position_value": 488317.596806,
+            "unrealized_pnl": -805995.296036,
+            "roe_pct": -311.360298,
+            "liquidation_price": null,
+            "margin_used": 97663.519361,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": -4543.85,
+            "entry_price": 770.748,
+            "current_price": 808.9,
+            "position_value": 3675520.265,
+            "unrealized_pnl": -173356.6937,
+            "roe_pct": -49.499884910000006,
+            "liquidation_price": 2485.7724638338,
+            "margin_used": 367552.0265,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xf517639a",
+            "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+            "coin": "LIT",
+            "side": "SHORT",
+            "size": -477453,
+            "entry_price": 2.1579,
+            "current_price": 2.627,
+            "position_value": 1254269.031,
+            "unrealized_pnl": -223973.0341,
+            "roe_pct": -108.69353796000001,
+            "liquidation_price": 17.8601601074,
+            "margin_used": 250853.8062,
+            "leverage": 5
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 15,
+      "candidate": {
+        "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "label": "0xfe7ce058",
+        "short_address": "0xfe7ce0...6ab7ae",
+        "score": 72,
+        "account_value": 36811880.371879004,
+        "day_pnl": -53318.640096,
+        "week_pnl": 1703293.108947,
+        "month_pnl": 14841028.603520999,
+        "month_roi": 0.4202171967,
+        "insider_suspicion_score": 71,
+        "insider_reasons": [
+          "월간 수익 $14.8M",
+          "주간 수익 $1.7M",
+          "월간 ROI +42.0%",
+          "총 포지션 $15.4M",
+          "최대 레버리지 40x",
+          "숏 방향 비중 98%",
+          "현재 미실현 수익 $847K"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 18,
+            "evidence": "월간 수익 $14.8M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.7M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 7,
+            "evidence": "월간 ROI +42.0%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 5,
+            "evidence": "총 포지션 $15.4M"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 14,
+            "evidence": "최대 레버리지 40x"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "숏 방향 비중 98%"
+          },
+          {
+            "code": "OPEN_POSITION_PROFIT",
+            "points": 6,
+            "evidence": "현재 미실현 수익 $847K"
+          }
+        ],
+        "radar_label": "내부자 의심 후보 · #15",
+        "radar_tags": [
+          "의심 점수 71",
+          "월간 수익 $14.8M",
+          "주간 수익 $1.7M",
+          "월간 ROI +42.0%",
+          "총 포지션 $15.4M",
+          "최대 레버리지 40x"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 71/100. 월간 수익 $14.8M, 주간 수익 $1.7M, 월간 ROI +42.0%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0xfe7ce058",
+          "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+          "short_address": "0xfe7ce0...6ab7ae",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 72,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "BTC",
+            "side": "SHORT",
+            "size": -128.50292,
+            "entry_price": 44006.7,
+            "current_price": 49228.00000000001,
+            "position_value": 6325941.74576,
+            "unrealized_pnl": -670949.713038,
+            "roe_pct": -474.58932508,
+            "liquidation_price": 82997.8083485045,
+            "margin_used": 158148.543644,
+            "leverage": 40
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ETH",
+            "side": "SHORT",
+            "size": -166.7673,
+            "entry_price": 2174.51,
+            "current_price": 1578.5,
+            "position_value": 263242.18305,
+            "unrealized_pnl": 99395.085212,
+            "roe_pct": 685.22387183,
+            "liquidation_price": 27408.5683216944,
+            "margin_used": 10529.687322,
+            "leverage": 25
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "BNB",
+            "side": "SHORT",
+            "size": -54.795,
+            "entry_price": 709.971,
+            "current_price": 467.682,
+            "position_value": 25626.63519,
+            "unrealized_pnl": 13276.27022,
+            "roe_pct": 341.26680462999997,
+            "liquidation_price": 75830.9224436536,
+            "margin_used": 2562.663519,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "DOGE",
+            "side": "LONG",
+            "size": 288019,
+            "entry_price": 0.092738,
+            "current_price": 0.048459999999999996,
+            "position_value": 13957.40074,
+            "unrealized_pnl": -12753.136407,
+            "roe_pct": -477.45713,
+            "liquidation_price": null,
+            "margin_used": 1395.740074,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "INJ",
+            "side": "SHORT",
+            "size": -6596.4,
+            "entry_price": 8.17427,
+            "current_price": 5.1595,
+            "position_value": 34034.1258,
+            "unrealized_pnl": 19886.63316,
+            "roe_pct": 184.40609464,
+            "liquidation_price": 610.6913008006,
+            "margin_used": 6806.82516,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "SUI",
+            "side": "LONG",
+            "size": 15927.8,
+            "entry_price": 1.03844,
+            "current_price": 0.56629,
+            "position_value": 9019.753862,
+            "unrealized_pnl": -7520.316215,
+            "roe_pct": -454.67257273,
+            "liquidation_price": null,
+            "margin_used": 901.975386,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "CRV",
+            "side": "LONG",
+            "size": 91298.1,
+            "entry_price": 0.27053,
+            "current_price": 0.13735999999999998,
+            "position_value": 12540.707016,
+            "unrealized_pnl": -12159.04851,
+            "roe_pct": -492.27404284,
+            "liquidation_price": null,
+            "margin_used": 1254.070701,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "LINK",
+            "side": "LONG",
+            "size": 3437.9,
+            "entry_price": 10.6,
+            "current_price": 7.7844,
+            "position_value": 26761.98876,
+            "unrealized_pnl": -9679.75124,
+            "roe_pct": -265.62264151,
+            "liquidation_price": null,
+            "margin_used": 2676.198876,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "STX",
+            "side": "SHORT",
+            "size": -309227.1,
+            "entry_price": 0.29287,
+            "current_price": 0.18172000000000002,
+            "position_value": 56192.748612,
+            "unrealized_pnl": 34372.09688,
+            "roe_pct": 189.76511632999998,
+            "liquidation_price": 13.0988607383,
+            "margin_used": 11238.549722,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "XRP",
+            "side": "LONG",
+            "size": 26268,
+            "entry_price": 1.452786,
+            "current_price": 0.8023699999999999,
+            "position_value": 21076.65516,
+            "unrealized_pnl": -17085.14344,
+            "roe_pct": -895.40556613,
+            "liquidation_price": null,
+            "margin_used": 1053.832758,
+            "leverage": 20
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "AAVE",
+            "side": "SHORT",
+            "size": -64.18,
+            "entry_price": 164.8924,
+            "current_price": 94.468,
+            "position_value": 6062.95624,
+            "unrealized_pnl": 4519.84426,
+            "roe_pct": 427.09340122,
+            "liquidation_price": 65294.4704912226,
+            "margin_used": 606.295624,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "COMP",
+            "side": "LONG",
+            "size": 1492.1,
+            "entry_price": 19.6519,
+            "current_price": 9.9242,
+            "position_value": 14807.89882,
+            "unrealized_pnl": -14514.740098,
+            "roe_pct": -247.50057692000001,
+            "liquidation_price": null,
+            "margin_used": 2961.579764,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "WLD",
+            "side": "SHORT",
+            "size": -1285.1,
+            "entry_price": 0.1875,
+            "current_price": 0.25217,
+            "position_value": 324.063667,
+            "unrealized_pnl": -83.106467,
+            "roe_pct": -344.90136423,
+            "liquidation_price": 3256.4471430654,
+            "margin_used": 32.406366,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "TRX",
+            "side": "SHORT",
+            "size": -162278,
+            "entry_price": 0.33559,
+            "current_price": 0.28649,
+            "position_value": 46491.02422,
+            "unrealized_pnl": 7967.90878,
+            "roe_pct": 146.31040935,
+            "liquidation_price": 25.7278953586,
+            "margin_used": 4649.102422,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ZRO",
+            "side": "SHORT",
+            "size": -628726.8,
+            "entry_price": 1.70818,
+            "current_price": 0.61501,
+            "position_value": 386673.269268,
+            "unrealized_pnl": 687305.766481,
+            "roe_pct": 319.98099758,
+            "liquidation_price": 6.9680555053,
+            "margin_used": 77334.653853,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "KAS",
+            "side": "SHORT",
+            "size": -3875266,
+            "entry_price": 0.024283,
+            "current_price": 0.024168,
+            "position_value": 93657.428688,
+            "unrealized_pnl": 448.232042,
+            "roe_pct": 1.42892161,
+            "liquidation_price": 0.9959935583,
+            "margin_used": 31219.142896,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "TIA",
+            "side": "SHORT",
+            "size": -293449.3,
+            "entry_price": 0.58432,
+            "current_price": 0.24042,
+            "position_value": 70551.080706,
+            "unrealized_pnl": 100919.025548,
+            "roe_pct": 294.27585879,
+            "liquidation_price": 13.8520727482,
+            "margin_used": 14110.216141,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MINA",
+            "side": "LONG",
+            "size": 163206,
+            "entry_price": 0.05715,
+            "current_price": 0.035591000000000005,
+            "position_value": 5808.664746,
+            "unrealized_pnl": -3518.65648,
+            "roe_pct": -113.17257318,
+            "liquidation_price": null,
+            "margin_used": 1936.221582,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "FET",
+            "side": "LONG",
+            "size": 54346,
+            "entry_price": 0.113241,
+            "current_price": 0.078229,
+            "position_value": 4251.433234,
+            "unrealized_pnl": -1902.795576,
+            "roe_pct": -154.59252774,
+            "liquidation_price": null,
+            "margin_used": 850.286646,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "NEAR",
+            "side": "SHORT",
+            "size": -7339.1,
+            "entry_price": 3.95174,
+            "current_price": 2.231,
+            "position_value": 16373.5321,
+            "unrealized_pnl": 12628.715826,
+            "roe_pct": 435.43920658,
+            "liquidation_price": 572.4012061406,
+            "margin_used": 1637.35321,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "IMX",
+            "side": "SHORT",
+            "size": -807195.8,
+            "entry_price": 0.11591,
+            "current_price": 0.06947,
+            "position_value": 56075.892226,
+            "unrealized_pnl": 37487.591226,
+            "roe_pct": 200.33238312,
+            "liquidation_price": 5.0178728173,
+            "margin_used": 11215.178445,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "JUP",
+            "side": "LONG",
+            "size": 35278,
+            "entry_price": 0.297343,
+            "current_price": 0.19518999999999997,
+            "position_value": 6885.91282,
+            "unrealized_pnl": -3603.7858,
+            "roe_pct": -343.55475124,
+            "liquidation_price": null,
+            "margin_used": 688.591282,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "RSR",
+            "side": "LONG",
+            "size": 8978135,
+            "entry_price": 0.001675,
+            "current_price": 0.0009629999999999999,
+            "position_value": 8645.944005,
+            "unrealized_pnl": -6397.206798,
+            "roe_pct": -127.57713225,
+            "liquidation_price": null,
+            "margin_used": 2881.981335,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ONDO",
+            "side": "SHORT",
+            "size": -59664,
+            "entry_price": 0.369566,
+            "current_price": 0.15225,
+            "position_value": 9083.844,
+            "unrealized_pnl": 12965.97233,
+            "roe_pct": 588.03085413,
+            "liquidation_price": 69.3779255357,
+            "margin_used": 908.3844,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "TAO",
+            "side": "SHORT",
+            "size": -14.469,
+            "entry_price": 271.482,
+            "current_price": 180.7,
+            "position_value": 2614.5483,
+            "unrealized_pnl": 1313.535753,
+            "roe_pct": 167.19802011,
+            "liquidation_price": 276241.9323450763,
+            "margin_used": 522.90966,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ENA",
+            "side": "LONG",
+            "size": 185898,
+            "entry_price": 0.185969,
+            "current_price": 0.12847,
+            "position_value": 23882.31606,
+            "unrealized_pnl": -10689.07797,
+            "roe_pct": -309.18851466,
+            "liquidation_price": null,
+            "margin_used": 2388.231606,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MNT",
+            "side": "SHORT",
+            "size": -295.5,
+            "entry_price": 0.6897,
+            "current_price": 0.19369,
+            "position_value": 57.235395,
+            "unrealized_pnl": 146.570991,
+            "roe_pct": 359.58390185,
+            "liquidation_price": 13517.3847925396,
+            "margin_used": 11.447079,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MERL",
+            "side": "LONG",
+            "size": 267068,
+            "entry_price": 0.035457,
+            "current_price": 0.025998,
+            "position_value": 6943.233864,
+            "unrealized_pnl": -2526.293522,
+            "roe_pct": -80.03441204,
+            "liquidation_price": null,
+            "margin_used": 2314.411288,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "EIGEN",
+            "side": "SHORT",
+            "size": -349926.71,
+            "entry_price": 0.1679,
+            "current_price": 0.06939999999999999,
+            "position_value": 24284.913674,
+            "unrealized_pnl": 34480.663943,
+            "roe_pct": 293.37467052,
+            "liquidation_price": 11.4841615962,
+            "margin_used": 4856.982734,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ZK",
+            "side": "SHORT",
+            "size": -3707411,
+            "entry_price": 0.017829,
+            "current_price": 0.006006,
+            "position_value": 22266.710466,
+            "unrealized_pnl": 43835.820305,
+            "roe_pct": 331.57444800999997,
+            "liquidation_price": 1.0833966564,
+            "margin_used": 4453.342093,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "POL",
+            "side": "LONG",
+            "size": 226449,
+            "entry_price": 0.083902,
+            "current_price": 0.055716,
+            "position_value": 12616.832484,
+            "unrealized_pnl": -6382.765062,
+            "roe_pct": -167.97105956000001,
+            "liquidation_price": null,
+            "margin_used": 2523.366496,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": -70226.67,
+            "entry_price": 61.8864,
+            "current_price": 69.212,
+            "position_value": 4860528.28404,
+            "unrealized_pnl": -514447.279396,
+            "roe_pct": -118.37038446000001,
+            "liquidation_price": 128.7981395662,
+            "margin_used": 486052.828404,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "FARTCOIN",
+            "side": "SHORT",
+            "size": -847147.4,
+            "entry_price": 0.19858,
+            "current_price": 0.06546,
+            "position_value": 55454.268804,
+            "unrealized_pnl": 112772.489833,
+            "roe_pct": 335.17999974,
+            "liquidation_price": 5.0050208838,
+            "margin_used": 11090.85376,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MORPHO",
+            "side": "SHORT",
+            "size": -10564.8,
+            "entry_price": 1.90458,
+            "current_price": 1.5538,
+            "position_value": 16415.58624,
+            "unrealized_pnl": 3706.0128,
+            "roe_pct": 92.0904147,
+            "liquidation_price": 379.6328900728,
+            "margin_used": 3283.117248,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "SYRUP",
+            "side": "SHORT",
+            "size": -1012608,
+            "entry_price": 0.193308,
+            "current_price": 0.06887599999999999,
+            "position_value": 69744.388608,
+            "unrealized_pnl": 126001.121893,
+            "roe_pct": 193.10959659,
+            "liquidation_price": 3.788066984,
+            "margin_used": 23248.129536,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "PUMP",
+            "side": "SHORT",
+            "size": -494830871,
+            "entry_price": 0.003104,
+            "current_price": 0.003105,
+            "position_value": 1536449.854455,
+            "unrealized_pnl": -349.810522,
+            "roe_pct": -0.22772639000000003,
+            "liquidation_price": 0.0115614978,
+            "margin_used": 153644.985445,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "XPL",
+            "side": "LONG",
+            "size": 8164,
+            "entry_price": 0.024007,
+            "current_price": 0.024182000000000002,
+            "position_value": 197.421848,
+            "unrealized_pnl": 1.4287,
+            "roe_pct": 3.6447702800000004,
+            "liquidation_price": null,
+            "margin_used": 39.484369,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "LINEA",
+            "side": "SHORT",
+            "size": -6087311,
+            "entry_price": 0.00232,
+            "current_price": 0.001648,
+            "position_value": 10031.888528,
+            "unrealized_pnl": 4095.878785,
+            "roe_pct": 86.97507598,
+            "liquidation_price": 0.6203255317,
+            "margin_used": 3343.962842,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ASTER",
+            "side": "SHORT",
+            "size": -891613,
+            "entry_price": 0.653224,
+            "current_price": 0.39623,
+            "position_value": 353283.81899,
+            "unrealized_pnl": 229139.581653,
+            "roe_pct": 196.71220404000002,
+            "liquidation_price": 4.876122028,
+            "margin_used": 70656.763798,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "ZEC",
+            "side": "SHORT",
+            "size": -320.46,
+            "entry_price": 788.8385,
+            "current_price": 808.9000000000001,
+            "position_value": 259220.094,
+            "unrealized_pnl": -6428.884265,
+            "roe_pct": -25.43159737,
+            "liquidation_price": 13866.8047615511,
+            "margin_used": 25922.0094,
+            "leverage": 10
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MON",
+            "side": "SHORT",
+            "size": -15187326,
+            "entry_price": 0.016505,
+            "current_price": 0.008831,
+            "position_value": 134119.275906,
+            "unrealized_pnl": 116560.4816,
+            "roe_pct": 232.48881912,
+            "liquidation_price": 0.2718351635,
+            "margin_used": 26823.855181,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "MEGA",
+            "side": "SHORT",
+            "size": -207467,
+            "entry_price": 0.047483,
+            "current_price": 0.036337,
+            "position_value": 7538.728379,
+            "unrealized_pnl": 2312.633994,
+            "roe_pct": 70.42581238,
+            "liquidation_price": 18.1890193249,
+            "margin_used": 2512.909459,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "LIT",
+            "side": "SHORT",
+            "size": -751,
+            "entry_price": 2.667821,
+            "current_price": 2.627,
+            "position_value": 1972.877,
+            "unrealized_pnl": 30.657234,
+            "roe_pct": 7.650788660000001,
+            "liquidation_price": 5321.3087187762,
+            "margin_used": 394.5754,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "XMR",
+            "side": "SHORT",
+            "size": -35.642,
+            "entry_price": 516.422,
+            "current_price": 390.05699999999996,
+            "position_value": 13902.411594,
+            "unrealized_pnl": 4503.928426,
+            "roe_pct": 122.34720268,
+            "liquidation_price": 112458.1219458657,
+            "margin_used": 2780.482318,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "SKR",
+            "side": "LONG",
+            "size": 1242538,
+            "entry_price": 0.01164,
+            "current_price": 0.009009000000000001,
+            "position_value": 11194.024842,
+            "unrealized_pnl": -3269.323252,
+            "roe_pct": -67.81258179000001,
+            "liquidation_price": null,
+            "margin_used": 3731.341614,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "AZTEC",
+            "side": "SHORT",
+            "size": -4937,
+            "entry_price": 0.012823,
+            "current_price": 0.00812,
+            "position_value": 40.08844,
+            "unrealized_pnl": 23.220646,
+            "roe_pct": 110.03466073999999,
+            "liquidation_price": 762.8362633862,
+            "margin_used": 13.362813,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "CHIP",
+            "side": "SHORT",
+            "size": -13620755,
+            "entry_price": 0.053108,
+            "current_price": 0.01962,
+            "position_value": 267239.2131,
+            "unrealized_pnl": 456135.149611,
+            "roe_pct": 189.16974659000002,
+            "liquidation_price": 0.2961158729,
+            "margin_used": 89079.7377,
+            "leverage": 3
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "GRAM",
+            "side": "LONG",
+            "size": 56385,
+            "entry_price": 1.069221,
+            "current_price": 0.7207899999999999,
+            "position_value": 40641.74415,
+            "unrealized_pnl": -19646.335311,
+            "roe_pct": -162.93714683,
+            "liquidation_price": null,
+            "margin_used": 8128.34883,
+            "leverage": 5
+          },
+          {
+            "wallet_label": "0xfe7ce058",
+            "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+            "coin": "USELESS",
+            "side": "LONG",
+            "size": 907142,
+            "entry_price": 0.119967,
+            "current_price": 0.124573,
+            "position_value": 113005.400366,
+            "unrealized_pnl": 4177.519518,
+            "roe_pct": 11.515944679999999,
+            "liquidation_price": null,
+            "margin_used": 37668.466788,
+            "leverage": 3
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 17,
+      "candidate": {
+        "address": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+        "label": "0x99b80757",
+        "short_address": "0x99b807...8ec23b",
+        "score": 72,
+        "account_value": 5659132.193946,
+        "day_pnl": -31930.450242,
+        "week_pnl": 1296222.055591,
+        "month_pnl": 2276220.4724,
+        "month_roi": 1.019431461,
+        "insider_suspicion_score": 59,
+        "insider_reasons": [
+          "월간 수익 $2.3M",
+          "주간 수익 $1.3M",
+          "월간 ROI +101.9%",
+          "총 포지션 $12.3M",
+          "단일 종목 비중 100%",
+          "롱 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 8,
+            "evidence": "월간 수익 $2.3M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.3M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 10,
+            "evidence": "월간 ROI +101.9%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 5,
+            "evidence": "총 포지션 $12.3M"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "롱 방향 비중 100%"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #17",
+        "radar_tags": [
+          "의심 점수 59",
+          "월간 수익 $2.3M",
+          "주간 수익 $1.3M",
+          "월간 ROI +101.9%",
+          "총 포지션 $12.3M",
+          "단일 종목 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 59/100. 월간 수익 $2.3M, 주간 수익 $1.3M, 월간 ROI +101.9%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x99b80757",
+          "address": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+          "short_address": "0x99b807...8ec23b",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 72,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x99b80757",
+            "address": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 250,
+            "entry_price": 47725.2,
+            "current_price": 49228,
+            "position_value": 12307000,
+            "unrealized_pnl": 375689.296013,
+            "roe_pct": 31.48768022,
+            "liquidation_price": 27081.6062827504,
+            "margin_used": 1230700,
+            "leverage": 10
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 18,
+      "candidate": {
+        "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+        "label": "0x5d2822d7",
+        "short_address": "0x5d2822...75caca",
+        "score": 72,
+        "account_value": 23355743.328067,
+        "day_pnl": -372867.609436,
+        "week_pnl": 3733824.184049,
+        "month_pnl": 8855744.528067,
+        "month_roi": 0.6107410525,
+        "insider_suspicion_score": 96,
+        "insider_reasons": [
+          "월간 수익 $8.9M",
+          "주간 수익 $3.7M",
+          "월간 ROI +61.1%",
+          "총 포지션 $72.8M",
+          "단일 종목 비중 100%",
+          "최대 레버리지 20x",
+          "롱 방향 비중 100%",
+          "현재 미실현 수익 $9.3M"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $8.9M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 12,
+            "evidence": "주간 수익 $3.7M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 10,
+            "evidence": "월간 ROI +61.1%"
+          },
+          {
+            "code": "TOTAL_EXPOSURE",
+            "points": 16,
+            "evidence": "총 포지션 $72.8M"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "MAX_LEVERAGE",
+            "points": 8,
+            "evidence": "최대 레버리지 20x"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "롱 방향 비중 100%"
+          },
+          {
+            "code": "OPEN_POSITION_PROFIT",
+            "points": 10,
+            "evidence": "현재 미실현 수익 $9.3M"
+          }
+        ],
+        "radar_label": "내부자 의심 후보 · #18",
+        "radar_tags": [
+          "의심 점수 96",
+          "월간 수익 $8.9M",
+          "주간 수익 $3.7M",
+          "월간 ROI +61.1%",
+          "총 포지션 $72.8M",
+          "단일 종목 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 96/100. 월간 수익 $8.9M, 주간 수익 $3.7M, 월간 ROI +61.1%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0x5d2822d7",
+          "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+          "short_address": "0x5d2822...75caca",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 72,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0x5d2822d7",
+            "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+            "coin": "BTC",
+            "side": "LONG",
+            "size": 1479.59476,
+            "entry_price": 42926.3,
+            "current_price": 49228.00000000001,
+            "position_value": 72837490.84528,
+            "unrealized_pnl": 9323855.77413,
+            "roe_pct": 293.60170501,
+            "liquidation_price": 34147.4110809228,
+            "margin_used": 3641874.542264,
+            "leverage": 20
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    },
+    {
+      "rank": 19,
+      "candidate": {
+        "address": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+        "label": "0xf02d028f",
+        "short_address": "0xf02d02...a55eb3",
+        "score": 72,
+        "account_value": 10312971.848663,
+        "day_pnl": 205116.959614,
+        "week_pnl": 1223363.941032,
+        "month_pnl": 3135978.141789,
+        "month_roi": 0.43694871,
+        "insider_suspicion_score": 55,
+        "insider_reasons": [
+          "월간 수익 $3.1M",
+          "주간 수익 $1.2M",
+          "월간 ROI +43.7%",
+          "단일 종목 비중 100%",
+          "숏 방향 비중 100%"
+        ],
+        "insider_suspicion_factors": [
+          {
+            "code": "MONTH_PROFIT",
+            "points": 12,
+            "evidence": "월간 수익 $3.1M"
+          },
+          {
+            "code": "WEEK_PROFIT",
+            "points": 8,
+            "evidence": "주간 수익 $1.2M"
+          },
+          {
+            "code": "MONTH_ROI",
+            "points": 7,
+            "evidence": "월간 ROI +43.7%"
+          },
+          {
+            "code": "POSITION_CONCENTRATION",
+            "points": 15,
+            "evidence": "단일 종목 비중 100%"
+          },
+          {
+            "code": "DIRECTION_BIAS",
+            "points": 13,
+            "evidence": "숏 방향 비중 100%"
+          }
+        ],
+        "radar_label": "심상치 않은 고래 · #19",
+        "radar_tags": [
+          "의심 점수 55",
+          "월간 수익 $3.1M",
+          "주간 수익 $1.2M",
+          "월간 ROI +43.7%",
+          "단일 종목 비중 100%",
+          "숏 방향 비중 100%"
+        ],
+        "radar_summary": "공개 데이터 기반 의심 점수 55/100. 월간 수익 $3.1M, 주간 수익 $1.2M, 월간 ROI +43.7%. 실제 내부자 또는 불법행위 여부를 판정한 결과가 아닙니다.",
+        "watched": false
+      },
+      "snapshot": {
+        "wallet": {
+          "label": "0xf02d028f",
+          "address": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+          "short_address": "0xf02d02...a55eb3",
+          "tags": [],
+          "weight": 1,
+          "enabled": true,
+          "notes": ""
+        },
+        "score": 72,
+        "verdict": "WATCH",
+        "recent_fills": [],
+        "open_positions": [
+          {
+            "wallet_label": "0xf02d028f",
+            "address": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+            "coin": "HYPE",
+            "side": "SHORT",
+            "size": -15282.62,
+            "entry_price": 64.4019,
+            "current_price": 69.21199999999999,
+            "position_value": 1057740.69544,
+            "unrealized_pnl": -73510.12335,
+            "roe_pct": -74.68790895000001,
+            "liquidation_price": 424.4744378296,
+            "margin_used": 105774.069544,
+            "leverage": 10
+          }
+        ],
+        "closed_pnl_usd": 0,
+        "fees_usd": 0,
+        "volume_usd": 0,
+        "newest_fill_ms": null,
+        "error": null
+      }
+    }
+  ],
+  "picks": [
+    {
+      "coin": "BTC",
+      "side": "LONG",
+      "walletCount": 6,
+      "positionValue": 163537498.3444,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 12169541.313725,
+      "avgScore": 75.40905617417,
+      "avgRoe": 200.5926975567908,
+      "dominance": 0.9627586622383114,
+      "conviction": 82.90519731285548,
+      "headline": "고래 6곳, BTC 롱 96% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 6개",
+        "포지션 노출 $163.5M",
+        "롱 방향 비중 96%",
+        "미실현 손익 +$12.2M",
+        "가중 평균 ROE +200.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:BTCUSDC.P"
+    },
+    {
+      "coin": "ZEC",
+      "side": "SHORT",
+      "walletCount": 4,
+      "positionValue": 18976834.445,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -1425248.038043,
+      "avgScore": 73.37774205267999,
+      "avgRoe": -48.2268218833131,
+      "dominance": 1,
+      "conviction": 80.05553126521846,
+      "headline": "고래 4곳, ZEC 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 4개",
+        "포지션 노출 $19.0M",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$1.4M",
+        "가중 평균 ROE -48.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ZECUSDC.P"
+    },
+    {
+      "coin": "AAVE",
+      "side": "SHORT",
+      "walletCount": 3,
+      "positionValue": 9638452.899680002,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 231811.49833,
+      "avgScore": 76.15144568167334,
+      "avgRoe": 13.826011124958118,
+      "dominance": 1,
+      "conviction": 76.19327781342739,
+      "headline": "고래 3곳, AAVE 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 3개",
+        "포지션 노출 $9.6M",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$232K",
+        "가중 평균 ROE +13.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:AAVEUSDC.P"
+    },
+    {
+      "coin": "XMR",
+      "side": "SHORT",
+      "walletCount": 3,
+      "positionValue": 7017730.01835,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -669195.49261,
+      "avgScore": 77.33333333333333,
+      "avgRoe": -53.11954890832863,
+      "dominance": 1,
+      "conviction": 75.51989666333249,
+      "headline": "고래 3곳, XMR 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 3개",
+        "포지션 노출 $7.0M",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$669K",
+        "가중 평균 ROE -53.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:XMRUSDC.P"
+    },
+    {
+      "coin": "HYPE",
+      "side": "LONG",
+      "walletCount": 2,
+      "positionValue": 21018360.37444,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 2190298.822136,
+      "avgScore": 76,
+      "avgRoe": 116.33862586635566,
+      "dominance": 0.7216871794474499,
+      "conviction": 70.45995411188716,
+      "headline": "고래 2곳, HYPE 롱 72% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $21.0M",
+        "롱 방향 비중 72%",
+        "미실현 손익 +$2.2M",
+        "가중 평균 ROE +116.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:HYPEUSDC.P"
+    },
+    {
+      "coin": "ETH",
+      "side": "SHORT",
+      "walletCount": 2,
+      "positionValue": 24789751.5096,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -125633.25742399998,
+      "avgScore": 72,
+      "avgRoe": -15.627440096652112,
+      "dominance": 0.7459895621198132,
+      "conviction": 68.6848024438041,
+      "headline": "고래 2곳, ETH 숏 75% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $24.8M",
+        "숏 방향 비중 75%",
+        "미실현 손익 -$126K",
+        "가중 평균 ROE -15.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ETHUSDC.P"
+    },
+    {
+      "coin": "SOL",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 9749216.13184,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -1008834.812938,
+      "avgScore": 72,
+      "avgRoe": -230.84457670999998,
+      "dominance": 0.9541716122218576,
+      "conviction": 65.92198545925851,
+      "headline": "고래 1곳, SOL 숏 95% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $9.7M",
+        "숏 방향 비중 95%",
+        "미실현 손익 -$1.0M",
+        "가중 평균 ROE -230.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SOLUSDC.P"
+    },
+    {
+      "coin": "HYPE",
+      "side": "SHORT",
+      "walletCount": 3,
+      "positionValue": 8105560.58884,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -161531.40570500004,
+      "avgScore": 73.48477901500667,
+      "avgRoe": -67.51989061632057,
+      "dominance": 0.27831282055255013,
+      "conviction": 65.80332675454845,
+      "headline": "고래 3곳, HYPE 숏 28% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 3개",
+        "포지션 노출 $8.1M",
+        "숏 방향 비중 28%",
+        "미실현 손익 -$162K",
+        "가중 평균 ROE -67.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:HYPEUSDC.P"
+    },
+    {
+      "coin": "ETH",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 8440943.35315,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 1380860.118486,
+      "avgScore": 76.45433704502,
+      "avgRoe": 488.96736504,
+      "dominance": 0.2540104378801868,
+      "conviction": 60.830178564916864,
+      "headline": "고래 1곳, ETH 롱 25% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $8.4M",
+        "롱 방향 비중 25%",
+        "미실현 손익 +$1.4M",
+        "가중 평균 ROE +489.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ETHUSDC.P"
+    },
+    {
+      "coin": "BTC",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 6325941.74576,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -670949.713038,
+      "avgScore": 72,
+      "avgRoe": -474.58932508,
+      "dominance": 0.03724133776168858,
+      "conviction": 56.67210130512861,
+      "headline": "고래 1곳, BTC 숏 4% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $6.3M",
+        "숏 방향 비중 4%",
+        "미실현 손익 -$671K",
+        "가중 평균 ROE -474.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:BTCUSDC.P"
+    },
+    {
+      "coin": "LIT",
+      "side": "SHORT",
+      "walletCount": 2,
+      "positionValue": 1256241.908,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -223942.37686599998,
+      "avgScore": 72,
+      "avgRoe": -108.5108239105742,
+      "dominance": 1,
+      "conviction": 56.18543320454843,
+      "headline": "고래 2곳, LIT 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $1.3M",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$224K",
+        "가중 평균 ROE -108.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:LITUSDC.P"
+    },
+    {
+      "coin": "PURR",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 1568220.98023,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 218055.435416,
+      "avgScore": 72,
+      "avgRoe": 48.450822110000004,
+      "dominance": 1,
+      "conviction": 54.56687882878659,
+      "headline": "고래 1곳, PURR 롱 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $1.6M",
+        "롱 방향 비중 100%",
+        "미실현 손익 +$218K",
+        "가중 평균 ROE +48.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:PURRUSDC.P"
+    },
+    {
+      "coin": "PUMP",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 1536449.854455,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -349.810522,
+      "avgScore": 72,
+      "avgRoe": -0.22772639000000003,
+      "dominance": 1,
+      "conviction": 54.39295862671969,
+      "headline": "고래 1곳, PUMP 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $1.5M",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$350",
+        "가중 평균 ROE -0.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:PUMPUSDC.P"
+    },
+    {
+      "coin": "SUI",
+      "side": "SHORT",
+      "walletCount": 2,
+      "positionValue": 548574.919817,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 100576.745655,
+      "avgScore": 74.22716852251,
+      "avgRoe": 29.262707254914666,
+      "dominance": 0.9838238163171685,
+      "conviction": 50.92050863527991,
+      "headline": "고래 2곳, SUI 숏 98% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $549K",
+        "숏 방향 비중 98%",
+        "미실현 손익 +$101K",
+        "가중 평균 ROE +29.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SUIUSDC.P"
+    },
+    {
+      "coin": "XPL",
+      "side": "LONG",
+      "walletCount": 2,
+      "positionValue": 488515.018654,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -805993.867336,
+      "avgScore": 72,
+      "avgRoe": -311.2329961150333,
+      "dominance": 1,
+      "conviction": 49.04160962693932,
+      "headline": "고래 2곳, XPL 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $489K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$806K",
+        "가중 평균 ROE -311.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:XPLUSDC.P"
+    },
+    {
+      "coin": "XRP",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 558449.52,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 481315.4956,
+      "avgScore": 76.45433704502,
+      "avgRoe": 925.81590721,
+      "dominance": 0.9636312282975295,
+      "conviction": 48.602646627090394,
+      "headline": "고래 1곳, XRP 숏 96% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $558K",
+        "숏 방향 비중 96%",
+        "미실현 손익 +$481K",
+        "가중 평균 ROE +925.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:XRPUSDC.P"
+    },
+    {
+      "coin": "LINK",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 539156.88528,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 436063.867517,
+      "avgScore": 76.45433704502,
+      "avgRoe": 447.14375311000003,
+      "dominance": 0.9527105562517281,
+      "conviction": 48.19350872334756,
+      "headline": "고래 1곳, LINK 숏 95% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $539K",
+        "숏 방향 비중 95%",
+        "미실현 손익 +$436K",
+        "가중 평균 ROE +447.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:LINKUSDC.P"
+    },
+    {
+      "coin": "KPEPE",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 363998,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 315812.749137,
+      "avgScore": 76.45433704502,
+      "avgRoe": 464.55980512,
+      "dominance": 1,
+      "conviction": 46.5999320053015,
+      "headline": "고래 1곳, KPEPE 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $364K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$316K",
+        "가중 평균 ROE +464.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:KPEPEUSDC.P"
+    },
+    {
+      "coin": "STRK",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 284085,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 329609.884498,
+      "avgScore": 76.45433704502,
+      "avgRoe": 268.54540654,
+      "dominance": 1,
+      "conviction": 45.374394442404885,
+      "headline": "고래 1곳, STRK 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $284K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$330K",
+        "가중 평균 ROE +268.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:STRKUSDC.P"
+    },
+    {
+      "coin": "UNI",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 277050.79116,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 286308.70686,
+      "avgScore": 76.45433704502,
+      "avgRoe": 508.21670331000007,
+      "dominance": 1,
+      "conviction": 45.26124040578884,
+      "headline": "고래 1곳, UNI 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $277K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$286K",
+        "가중 평균 ROE +508.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:UNIUSDC.P"
+    },
+    {
+      "coin": "NEAR",
+      "side": "SHORT",
+      "walletCount": 2,
+      "positionValue": 125408.5258,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 64556.885908,
+      "avgScore": 74.22716852251,
+      "avgRoe": 337.34031299216565,
+      "dominance": 1,
+      "conviction": 44.69795537629321,
+      "headline": "고래 2곳, NEAR 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 2개",
+        "포지션 노출 $125K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$65K",
+        "가중 평균 ROE +337.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:NEARUSDC.P"
+    },
+    {
+      "coin": "LTC",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 422503.14168,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -59386.815375,
+      "avgScore": 72,
+      "avgRoe": -163.54763219,
+      "dominance": 1,
+      "conviction": 44.66097385233238,
+      "headline": "고래 1곳, LTC 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $423K",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$59K",
+        "가중 평균 ROE -163.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:LTCUSDC.P"
+    },
+    {
+      "coin": "PAXG",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 422393.349672,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -77604.595928,
+      "avgScore": 72,
+      "avgRoe": -155.20982958,
+      "dominance": 1,
+      "conviction": 44.65945878619859,
+      "headline": "고래 1곳, PAXG 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $422K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$78K",
+        "가중 평균 ROE -155.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:PAXGUSDC.P"
+    },
+    {
+      "coin": "ZRO",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 386673.269268,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 687305.766481,
+      "avgScore": 72,
+      "avgRoe": 319.98099758,
+      "dominance": 1,
+      "conviction": 44.15718136923594,
+      "headline": "고래 1곳, ZRO 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $387K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$687K",
+        "가중 평균 ROE +320.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ZROUSDC.P"
+    },
+    {
+      "coin": "ASTER",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 353283.81899,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 229139.581653,
+      "avgScore": 72,
+      "avgRoe": 196.71220404000005,
+      "dominance": 1,
+      "conviction": 43.67016807698761,
+      "headline": "고래 1곳, ASTER 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $353K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$229K",
+        "가중 평균 ROE +196.7%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ASTERUSDC.P"
+    },
+    {
+      "coin": "PENDLE",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 148483.87814,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 706553.64376,
+      "avgScore": 76.45433704502,
+      "avgRoe": 413.17113323,
+      "dominance": 1,
+      "conviction": 43.022958172868975,
+      "headline": "고래 1곳, PENDLE 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $148K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$707K",
+        "가중 평균 ROE +413.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:PENDLEUSDC.P"
+    },
+    {
+      "coin": "ADA",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 137216.22635,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 633642.138928,
+      "avgScore": 76.45433704502,
+      "avgRoe": 821.99554091,
+      "dominance": 1,
+      "conviction": 42.8100399420119,
+      "headline": "고래 1곳, ADA 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $137K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$634K",
+        "가중 평균 ROE +822.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ADAUSDC.P"
+    },
+    {
+      "coin": "CHIP",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 267239.2131,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 456135.149611,
+      "avgScore": 72,
+      "avgRoe": 189.16974659000002,
+      "dominance": 1,
+      "conviction": 42.330316929896185,
+      "headline": "고래 1곳, CHIP 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $267K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$456K",
+        "가중 평균 ROE +189.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:CHIPUSDC.P"
+    },
+    {
+      "coin": "ONDO",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 146353.3575,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 1954.49935,
+      "avgScore": 76.45433704502,
+      "avgRoe": 13.53542109,
+      "dominance": 0.941559395612253,
+      "conviction": 42.04787273464596,
+      "headline": "고래 1곳, ONDO 롱 94% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $146K",
+        "롱 방향 비중 94%",
+        "미실현 손익 +$2K",
+        "가중 평균 ROE +13.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ONDOUSDC.P"
+    },
+    {
+      "coin": "GRASS",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 72762.049304,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 611286.865106,
+      "avgScore": 76.45433704502,
+      "avgRoe": 268.0891025,
+      "dominance": 1,
+      "conviction": 41.5334477541773,
+      "headline": "고래 1곳, GRASS 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $73K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$611K",
+        "가중 평균 ROE +268.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:GRASSUSDC.P"
+    },
+    {
+      "coin": "AVAX",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 69237.81858,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 440026.49227,
+      "avgScore": 76.45433704502,
+      "avgRoe": 864.04345032,
+      "dominance": 1,
+      "conviction": 41.46062238046362,
+      "headline": "고래 1곳, AVAX 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $69K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$440K",
+        "가중 평균 ROE +864.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:AVAXUSDC.P"
+    },
+    {
+      "coin": "FIL",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 62389.47,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 393649.552378,
+      "avgScore": 76.45433704502,
+      "avgRoe": 431.59634709,
+      "dominance": 1,
+      "conviction": 41.31816729273676,
+      "headline": "고래 1곳, FIL 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $62K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$394K",
+        "가중 평균 ROE +431.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:FILUSDC.P"
+    },
+    {
+      "coin": "KSHIB",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 37728,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 148328.179476,
+      "avgScore": 76.45433704502,
+      "avgRoe": 797.22253727,
+      "dominance": 1,
+      "conviction": 40.79466292371034,
+      "headline": "고래 1곳, KSHIB 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $38K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$148K",
+        "가중 평균 ROE +797.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:KSHIBUSDC.P"
+    },
+    {
+      "coin": "ENA",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 241378.17196,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -54646.87578,
+      "avgScore": 72,
+      "avgRoe": -292.64979625,
+      "dominance": 0.9099665531106189,
+      "conviction": 40.46120588001923,
+      "headline": "고래 1곳, ENA 숏 91% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $241K",
+        "숏 방향 비중 91%",
+        "미실현 손익 -$55K",
+        "가중 평균 ROE -292.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ENAUSDC.P"
+    },
+    {
+      "coin": "STX",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 294736.719816,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -95216.10943,
+      "avgScore": 72,
+      "avgRoe": -122.08670163,
+      "dominance": 0.8398745227531981,
+      "conviction": 40.21045702931988,
+      "headline": "고래 1곳, STX 롱 84% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $295K",
+        "롱 방향 비중 84%",
+        "미실현 손익 -$95K",
+        "가중 평균 ROE -122.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:STXUSDC.P"
+    },
+    {
+      "coin": "SOL",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 468250,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 28457.06716,
+      "avgScore": 76.45433704502,
+      "avgRoe": 129.41120712,
+      "dominance": 0.04582838777814238,
+      "conviction": 40.04913382037735,
+      "headline": "고래 1곳, SOL 롱 5% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $468K",
+        "롱 방향 비중 5%",
+        "미실현 손익 +$28K",
+        "가중 평균 ROE +129.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SOLUSDC.P"
+    },
+    {
+      "coin": "MON",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 134119.275906,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 116560.4816,
+      "avgScore": 72,
+      "avgRoe": 232.48881912,
+      "dominance": 1,
+      "conviction": 39.979416757961225,
+      "headline": "고래 1곳, MON 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $134K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$117K",
+        "가중 평균 ROE +232.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MONUSDC.P"
+    },
+    {
+      "coin": "USELESS",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 113005.400366,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 4177.519518,
+      "avgScore": 72,
+      "avgRoe": 11.515944679999999,
+      "dominance": 1,
+      "conviction": 39.57089183294114,
+      "headline": "고래 1곳, USELESS 롱 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $113K",
+        "롱 방향 비중 100%",
+        "미실현 손익 +$4K",
+        "가중 평균 ROE +11.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:USELESSUSDC.P"
+    },
+    {
+      "coin": "KAS",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 93657.428688,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 448.232042,
+      "avgScore": 72,
+      "avgRoe": 1.42892161,
+      "dominance": 1,
+      "conviction": 39.187030094187676,
+      "headline": "고래 1곳, KAS 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $94K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$448",
+        "가중 평균 ROE +1.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:KASUSDC.P"
+    },
+    {
+      "coin": "NOT",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 72308.87057,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -44823.691921,
+      "avgScore": 72,
+      "avgRoe": -114.80247072,
+      "dominance": 1,
+      "conviction": 38.75251397896978,
+      "headline": "고래 1곳, NOT 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $72K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$45K",
+        "가중 평균 ROE -114.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:NOTUSDC.P"
+    },
+    {
+      "coin": "TIA",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 70551.080706,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 100919.025548,
+      "avgScore": 72,
+      "avgRoe": 294.27585879,
+      "dominance": 1,
+      "conviction": 38.71621058728644,
+      "headline": "고래 1곳, TIA 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $71K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$101K",
+        "가중 평균 ROE +294.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:TIAUSDC.P"
+    },
+    {
+      "coin": "SYRUP",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 69744.388608,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 126001.121893,
+      "avgScore": 72,
+      "avgRoe": 193.10959659,
+      "dominance": 1,
+      "conviction": 38.699522868459795,
+      "headline": "고래 1곳, SYRUP 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $70K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$126K",
+        "가중 평균 ROE +193.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SYRUPUSDC.P"
+    },
+    {
+      "coin": "CRV",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 60689.452872,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 80896.678904,
+      "avgScore": 76.45433704502,
+      "avgRoe": 571.36018824,
+      "dominance": 0.8287494246198552,
+      "conviction": 38.54260169556731,
+      "headline": "고래 1곳, CRV 숏 83% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $61K",
+        "숏 방향 비중 83%",
+        "미실현 손익 +$81K",
+        "가중 평균 ROE +571.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:CRVUSDC.P"
+    },
+    {
+      "coin": "IMX",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 56075.892226,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 37487.591226,
+      "avgScore": 72,
+      "avgRoe": 200.33238311999997,
+      "dominance": 1,
+      "conviction": 38.41413782771578,
+      "headline": "고래 1곳, IMX 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $56K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$37K",
+        "가중 평균 ROE +200.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:IMXUSDC.P"
+    },
+    {
+      "coin": "FARTCOIN",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 55454.268804,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 112772.489833,
+      "avgScore": 72,
+      "avgRoe": 335.1799997400001,
+      "dominance": 1,
+      "conviction": 38.40103969084447,
+      "headline": "고래 1곳, FARTCOIN 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $55K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$113K",
+        "가중 평균 ROE +335.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:FARTCOINUSDC.P"
+    },
+    {
+      "coin": "TRX",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 46491.02422,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 7967.90878,
+      "avgScore": 72,
+      "avgRoe": 146.31040935,
+      "dominance": 1,
+      "conviction": 38.211005925925846,
+      "headline": "고래 1곳, TRX 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $46K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$8K",
+        "가중 평균 ROE +146.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:TRXUSDC.P"
+    },
+    {
+      "coin": "GRAM",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 40641.74415,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -19646.335311,
+      "avgScore": 72,
+      "avgRoe": -162.93714683,
+      "dominance": 1,
+      "conviction": 38.085800391090444,
+      "headline": "고래 1곳, GRAM 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $41K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$20K",
+        "가중 평균 ROE -162.9%"
+      ],
+      "chart_symbol": "HYPERLIQUID:GRAMUSDC.P"
+    },
+    {
+      "coin": "INJ",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 34034.1258,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 19886.63316,
+      "avgScore": 72,
+      "avgRoe": 184.40609464,
+      "dominance": 1,
+      "conviction": 37.94321387927758,
+      "headline": "고래 1곳, INJ 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $34K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$20K",
+        "가중 평균 ROE +184.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:INJUSDC.P"
+    },
+    {
+      "coin": "BNB",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 25626.63519,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 13276.27022,
+      "avgScore": 72,
+      "avgRoe": 341.2668046299999,
+      "dominance": 1,
+      "conviction": 37.76000214580413,
+      "headline": "고래 1곳, BNB 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $26K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$13K",
+        "가중 평균 ROE +341.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:BNBUSDC.P"
+    },
+    {
+      "coin": "EIGEN",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 24284.913674,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 34480.663943,
+      "avgScore": 72,
+      "avgRoe": 293.37467052,
+      "dominance": 1,
+      "conviction": 37.730577032298925,
+      "headline": "고래 1곳, EIGEN 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $24K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$34K",
+        "가중 평균 ROE +293.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:EIGENUSDC.P"
+    },
+    {
+      "coin": "ZK",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 22266.710466,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 43835.820305,
+      "avgScore": 72,
+      "avgRoe": 331.57444800999997,
+      "dominance": 1,
+      "conviction": 37.68621839799459,
+      "headline": "고래 1곳, ZK 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $22K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$44K",
+        "가중 평균 ROE +331.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ZKUSDC.P"
+    },
+    {
+      "coin": "BLUR",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 21794.93037,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -77931.324319,
+      "avgScore": 72,
+      "avgRoe": -234.43572977,
+      "dominance": 1,
+      "conviction": 37.67583204909499,
+      "headline": "고래 1곳, BLUR 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $22K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$78K",
+        "가중 평균 ROE -234.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:BLURUSDC.P"
+    },
+    {
+      "coin": "MORPHO",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 16415.58624,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 3706.0128,
+      "avgScore": 72,
+      "avgRoe": 92.0904147,
+      "dominance": 1,
+      "conviction": 37.556947577565325,
+      "headline": "고래 1곳, MORPHO 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $16K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$4K",
+        "가중 평균 ROE +92.1%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MORPHOUSDC.P"
+    },
+    {
+      "coin": "COMP",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 14807.89882,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -14514.740098,
+      "avgScore": 72,
+      "avgRoe": -247.50057692000001,
+      "dominance": 1,
+      "conviction": 37.52125351431248,
+      "headline": "고래 1곳, COMP 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $15K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$15K",
+        "가중 평균 ROE -247.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:COMPUSDC.P"
+    },
+    {
+      "coin": "DOGE",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 13957.40074,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -12753.136407,
+      "avgScore": 72,
+      "avgRoe": -477.45713,
+      "dominance": 1,
+      "conviction": 37.502339997175056,
+      "headline": "고래 1곳, DOGE 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $14K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$13K",
+        "가중 평균 ROE -477.5%"
+      ],
+      "chart_symbol": "HYPERLIQUID:DOGEUSDC.P"
+    },
+    {
+      "coin": "POL",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 12616.832484,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -6382.765062,
+      "avgScore": 72,
+      "avgRoe": -167.97105956000001,
+      "dominance": 1,
+      "conviction": 37.47248503514594,
+      "headline": "고래 1곳, POL 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $13K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$6K",
+        "가중 평균 ROE -168.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:POLUSDC.P"
+    },
+    {
+      "coin": "SKR",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 11194.024842,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -3269.323252,
+      "avgScore": 72,
+      "avgRoe": -67.81258179000001,
+      "dominance": 1,
+      "conviction": 37.44074062888488,
+      "headline": "고래 1곳, SKR 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $11K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$3K",
+        "가중 평균 ROE -67.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SKRUSDC.P"
+    },
+    {
+      "coin": "LINEA",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 10031.888528,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 4095.878785,
+      "avgScore": 72,
+      "avgRoe": 86.97507598,
+      "dominance": 1,
+      "conviction": 37.41476770147774,
+      "headline": "고래 1곳, LINEA 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $10K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$4K",
+        "가중 평균 ROE +87.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:LINEAUSDC.P"
+    },
+    {
+      "coin": "RSR",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 8645.944005,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -6397.206798,
+      "avgScore": 72,
+      "avgRoe": -127.57713225,
+      "dominance": 1,
+      "conviction": 37.38374050224333,
+      "headline": "고래 1곳, RSR 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $9K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$6K",
+        "가중 평균 ROE -127.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:RSRUSDC.P"
+    },
+    {
+      "coin": "MEGA",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 7538.728379,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 2312.633994,
+      "avgScore": 72,
+      "avgRoe": 70.42581238,
+      "dominance": 1,
+      "conviction": 37.358912225643635,
+      "headline": "고래 1곳, MEGA 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $8K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$2K",
+        "가중 평균 ROE +70.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MEGAUSDC.P"
+    },
+    {
+      "coin": "MERL",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 6943.233864,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -2526.293522,
+      "avgScore": 72,
+      "avgRoe": -80.03441204,
+      "dominance": 1,
+      "conviction": 37.34554372901229,
+      "headline": "고래 1곳, MERL 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $7K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$3K",
+        "가중 평균 ROE -80.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MERLUSDC.P"
+    },
+    {
+      "coin": "JUP",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 6885.91282,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -3603.7858,
+      "avgScore": 72,
+      "avgRoe": -343.55475124,
+      "dominance": 1,
+      "conviction": 37.34425634828857,
+      "headline": "고래 1곳, JUP 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $7K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$4K",
+        "가중 평균 ROE -343.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:JUPUSDC.P"
+    },
+    {
+      "coin": "MINA",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 5808.664746,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -3518.65648,
+      "avgScore": 72,
+      "avgRoe": -113.17257318000001,
+      "dominance": 1,
+      "conviction": 37.32004406549781,
+      "headline": "고래 1곳, MINA 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $6K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$4K",
+        "가중 평균 ROE -113.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MINAUSDC.P"
+    },
+    {
+      "coin": "FET",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 4251.433234,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -1902.795576,
+      "avgScore": 72,
+      "avgRoe": -154.59252774,
+      "dominance": 1,
+      "conviction": 37.28498235223047,
+      "headline": "고래 1곳, FET 롱 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $4K",
+        "롱 방향 비중 100%",
+        "미실현 손익 -$2K",
+        "가중 평균 ROE -154.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:FETUSDC.P"
+    },
+    {
+      "coin": "TAO",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 2614.5483,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 1313.535753,
+      "avgScore": 72,
+      "avgRoe": 167.19802011,
+      "dominance": 1,
+      "conviction": 37.24804886594393,
+      "headline": "고래 1곳, TAO 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $3K",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$1K",
+        "가중 평균 ROE +167.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:TAOUSDC.P"
+    },
+    {
+      "coin": "WLD",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 324.063667,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -83.106467,
+      "avgScore": 72,
+      "avgRoe": -344.90136423,
+      "dominance": 1,
+      "conviction": 37.19623274542283,
+      "headline": "고래 1곳, WLD 숏 100% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $324",
+        "숏 방향 비중 100%",
+        "미실현 손익 -$83",
+        "가중 평균 ROE -344.9%"
+      ],
+      "chart_symbol": "HYPERLIQUID:WLDUSDC.P"
+    },
+    {
+      "coin": "MNT",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 57.235395,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 146.570991,
+      "avgScore": 72,
+      "avgRoe": 359.58390185,
+      "dominance": 1,
+      "conviction": 37.190186175008435,
+      "headline": "고래 1곳, MNT 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $57",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$147",
+        "가중 평균 ROE +359.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:MNTUSDC.P"
+    },
+    {
+      "coin": "AZTEC",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 40.08844,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 23.220646,
+      "avgScore": 72,
+      "avgRoe": 110.03466073999998,
+      "dominance": 1,
+      "conviction": 37.189797535911396,
+      "headline": "고래 1곳, AZTEC 숏 100% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $40",
+        "숏 방향 비중 100%",
+        "미실현 손익 +$23",
+        "가중 평균 ROE +110.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:AZTECUSDC.P"
+    },
+    {
+      "coin": "STX",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 56192.748612,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 34372.09688,
+      "avgScore": 72,
+      "avgRoe": 189.76511632999998,
+      "dominance": 0.16012547724680187,
+      "conviction": 30.41659892320955,
+      "headline": "고래 1곳, STX 숏 16% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $56K",
+        "숏 방향 비중 16%",
+        "미실현 손익 +$34K",
+        "가중 평균 ROE +189.8%"
+      ],
+      "chart_symbol": "HYPERLIQUID:STXUSDC.P"
+    },
+    {
+      "coin": "LINK",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 26761.98876,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -9679.75124,
+      "avgScore": 72,
+      "avgRoe": -265.62264151,
+      "dominance": 0.047289443748271986,
+      "conviction": 29.784861034212607,
+      "headline": "고래 1곳, LINK 롱 5% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $27K",
+        "롱 방향 비중 5%",
+        "미실현 손익 -$10K",
+        "가중 평균 ROE -265.6%"
+      ],
+      "chart_symbol": "HYPERLIQUID:LINKUSDC.P"
+    },
+    {
+      "coin": "ENA",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 23882.31606,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -10689.07797,
+      "avgScore": 72,
+      "avgRoe": -309.18851466,
+      "dominance": 0.09003344688938118,
+      "conviction": 29.72173761183977,
+      "headline": "고래 1곳, ENA 롱 9% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $24K",
+        "롱 방향 비중 9%",
+        "미실현 손익 -$11K",
+        "가중 평균 ROE -309.2%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ENAUSDC.P"
+    },
+    {
+      "coin": "XRP",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 21076.65516,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -17085.14344,
+      "avgScore": 72,
+      "avgRoe": -895.40556613,
+      "dominance": 0.03636877170247055,
+      "conviction": 29.66000668101924,
+      "headline": "고래 1곳, XRP 롱 4% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $21K",
+        "롱 방향 비중 4%",
+        "미실현 손익 -$17K",
+        "가중 평균 ROE -895.4%"
+      ],
+      "chart_symbol": "HYPERLIQUID:XRPUSDC.P"
+    },
+    {
+      "coin": "CRV",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 12540.707016,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -12159.04851,
+      "avgScore": 72,
+      "avgRoe": -492.27404284,
+      "dominance": 0.17125057538014482,
+      "conviction": 29.470788104272778,
+      "headline": "고래 1곳, CRV 롱 17% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $13K",
+        "롱 방향 비중 17%",
+        "미실현 손익 -$12K",
+        "가중 평균 ROE -492.3%"
+      ],
+      "chart_symbol": "HYPERLIQUID:CRVUSDC.P"
+    },
+    {
+      "coin": "ONDO",
+      "side": "SHORT",
+      "walletCount": 1,
+      "positionValue": 9083.844,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": 12965.97233,
+      "avgScore": 72,
+      "avgRoe": 588.03085413,
+      "dominance": 0.05844060438774689,
+      "conviction": 29.39354994680689,
+      "headline": "고래 1곳, ONDO 숏 6% 집결",
+      "tone": "profit",
+      "label_code": "PROFITABLE_CONVERGENCE",
+      "label": "수익 동반 집결",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $9K",
+        "숏 방향 비중 6%",
+        "미실현 손익 +$13K",
+        "가중 평균 ROE +588.0%"
+      ],
+      "chart_symbol": "HYPERLIQUID:ONDOUSDC.P"
+    },
+    {
+      "coin": "SUI",
+      "side": "LONG",
+      "walletCount": 1,
+      "positionValue": 9019.753862,
+      "fillValue": 0,
+      "fillCount": 0,
+      "pnl": -7520.316215,
+      "avgScore": 72,
+      "avgRoe": -454.67257273,
+      "dominance": 0.01617618368283151,
+      "conviction": 29.39211461242441,
+      "headline": "고래 1곳, SUI 롱 2% 몰렸다가 손실 중",
+      "tone": "trapped",
+      "label_code": "TRAPPED_WHALES",
+      "label": "물린 고래 군단",
+      "reasons": [
+        "동일 방향 지갑 1개",
+        "포지션 노출 $9K",
+        "롱 방향 비중 2%",
+        "미실현 손익 -$8K",
+        "가중 평균 ROE -454.7%"
+      ],
+      "chart_symbol": "HYPERLIQUID:SUIUSDC.P"
+    }
+  ],
+  "summary": {
+    "observed_at_ms": 1798349753136,
+    "scanned_candidates": 24,
+    "source": {
+      "name": "Hyperliquid public leaderboard and Info API",
+      "provider": "Hyperliquid",
+      "leaderboard_url": "https://stats-data.hyperliquid.xyz/Mainnet/leaderboard",
+      "info_api_url": "https://api.hyperliquid.xyz/info",
+      "radar_source": "vercel_lightweight_hyperliquid"
+    },
+    "capture_parameters": {
+      "top": 12,
+      "pool": 36,
+      "scan_limit": 24,
+      "min_score": 45,
+      "lookback_hours": 6
+    },
+    "wallet_count": 12,
+    "position_count": 95,
+    "long_usd": 196811415.209731,
+    "short_usd": 93087091.729675,
+    "gross_usd": 289898506.93940604,
+    "net_usd": 103724323.48005602,
+    "largest_position": {
+      "wallet_address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+      "wallet_label": "0x5d2822d7",
+      "coin": "BTC",
+      "side": "LONG",
+      "position_usd": 72837490.84528,
+      "unrealized_pnl_usd": 9323855.77413,
+      "leverage": 20
+    },
+    "largest_position_share_pct": 25.125169361601557,
+    "top_five_position_count": 5,
+    "top_five_positions_share_pct": 67.1909723837328,
+    "top_wallet_share_pct": 38.83968014154503,
+    "top_four_wallet_count": 4,
+    "top_four_wallets_share_pct": 82.2663917629336,
+    "positions": [
+      {
+        "wallet_address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+        "wallet_label": "0x5d2822d7",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 72837490.84528,
+        "unrealized_pnl_usd": 9323855.77413,
+        "leverage": 20
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 49578966.1032,
+        "unrealized_pnl_usd": -219328.385853,
+        "leverage": 40
+      },
+      {
+        "wallet_address": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+        "wallet_label": "0x3f35bbc7",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 28075620.90364,
+        "unrealized_pnl_usd": 2698104.602523,
+        "leverage": 40
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "ETH",
+        "side": "SHORT",
+        "position_usd": 24526509.32655,
+        "unrealized_pnl_usd": -225028.342636,
+        "leverage": 25
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "HYPE",
+        "side": "LONG",
+        "position_usd": 19767038.55984,
+        "unrealized_pnl_usd": 2071116.398236,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+        "wallet_label": "0x99b80757",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 12307000,
+        "unrealized_pnl_usd": 375689.296013,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "SOL",
+        "side": "SHORT",
+        "position_usd": 9749216.13184,
+        "unrealized_pnl_usd": -1008834.812938,
+        "leverage": 20
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "ZEC",
+        "side": "SHORT",
+        "position_usd": 9379794.086,
+        "unrealized_pnl_usd": -1109777.5792,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+        "wallet_label": "0x77375a8c",
+        "coin": "AAVE",
+        "side": "SHORT",
+        "position_usd": 8769542.84844,
+        "unrealized_pnl_usd": -110841.99753,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "ETH",
+        "side": "LONG",
+        "position_usd": 8440943.35315,
+        "unrealized_pnl_usd": 1380860.118486,
+        "leverage": 25
+      },
+      {
+        "wallet_address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+        "wallet_label": "0x77375a8c",
+        "coin": "XMR",
+        "side": "SHORT",
+        "position_usd": 6808799.106756,
+        "unrealized_pnl_usd": -678670.921036,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "BTC",
+        "side": "SHORT",
+        "position_usd": 6325941.74576,
+        "unrealized_pnl_usd": -670949.713038,
+        "leverage": 40
+      },
+      {
+        "wallet_address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+        "wallet_label": "0xdf6097a9",
+        "coin": "ZEC",
+        "side": "SHORT",
+        "position_usd": 5662300,
+        "unrealized_pnl_usd": -135684.880878,
+        "leverage": 7
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "HYPE",
+        "side": "SHORT",
+        "position_usd": 4860528.28404,
+        "unrealized_pnl_usd": -514447.279396,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "ZEC",
+        "side": "SHORT",
+        "position_usd": 3675520.265,
+        "unrealized_pnl_usd": -173356.6937,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "HYPE",
+        "side": "SHORT",
+        "position_usd": 2187291.60936,
+        "unrealized_pnl_usd": 426425.997041,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "PURR",
+        "side": "LONG",
+        "position_usd": 1568220.98023,
+        "unrealized_pnl_usd": 218055.435416,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "PUMP",
+        "side": "SHORT",
+        "position_usd": 1536449.854455,
+        "unrealized_pnl_usd": -349.810522,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "LIT",
+        "side": "SHORT",
+        "position_usd": 1254269.031,
+        "unrealized_pnl_usd": -223973.0341,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+        "wallet_label": "0xb8ebd6ed",
+        "coin": "HYPE",
+        "side": "LONG",
+        "position_usd": 1251321.8146,
+        "unrealized_pnl_usd": 119182.4239,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+        "wallet_label": "0xf02d028f",
+        "coin": "HYPE",
+        "side": "SHORT",
+        "position_usd": 1057740.69544,
+        "unrealized_pnl_usd": -73510.12335,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "AAVE",
+        "side": "SHORT",
+        "position_usd": 862847.095,
+        "unrealized_pnl_usd": 338133.6516,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 738420,
+        "unrealized_pnl_usd": -8780,
+        "leverage": 40
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "XRP",
+        "side": "SHORT",
+        "position_usd": 558449.52,
+        "unrealized_pnl_usd": 481315.4956,
+        "leverage": 20
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "LINK",
+        "side": "SHORT",
+        "position_usd": 539156.88528,
+        "unrealized_pnl_usd": 436063.867517,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "SUI",
+        "side": "SHORT",
+        "position_usd": 512479.651846,
+        "unrealized_pnl_usd": -10978.140126,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "XPL",
+        "side": "LONG",
+        "position_usd": 488317.596806,
+        "unrealized_pnl_usd": -805995.296036,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "SOL",
+        "side": "LONG",
+        "position_usd": 468250,
+        "unrealized_pnl_usd": 28457.06716,
+        "leverage": 20
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "LTC",
+        "side": "SHORT",
+        "position_usd": 422503.14168,
+        "unrealized_pnl_usd": -59386.815375,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "PAXG",
+        "side": "LONG",
+        "position_usd": 422393.349672,
+        "unrealized_pnl_usd": -77604.595928,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ZRO",
+        "side": "SHORT",
+        "position_usd": 386673.269268,
+        "unrealized_pnl_usd": 687305.766481,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "KPEPE",
+        "side": "SHORT",
+        "position_usd": 363998,
+        "unrealized_pnl_usd": 315812.749137,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ASTER",
+        "side": "SHORT",
+        "position_usd": 353283.81899,
+        "unrealized_pnl_usd": 229139.581653,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "STX",
+        "side": "LONG",
+        "position_usd": 294736.719816,
+        "unrealized_pnl_usd": -95216.10943,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "STRK",
+        "side": "SHORT",
+        "position_usd": 284085,
+        "unrealized_pnl_usd": 329609.884498,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "UNI",
+        "side": "SHORT",
+        "position_usd": 277050.79116,
+        "unrealized_pnl_usd": 286308.70686,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "CHIP",
+        "side": "SHORT",
+        "position_usd": 267239.2131,
+        "unrealized_pnl_usd": 456135.149611,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ETH",
+        "side": "SHORT",
+        "position_usd": 263242.18305,
+        "unrealized_pnl_usd": 99395.085212,
+        "leverage": 25
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ZEC",
+        "side": "SHORT",
+        "position_usd": 259220.094,
+        "unrealized_pnl_usd": -6428.884265,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "ENA",
+        "side": "SHORT",
+        "position_usd": 241378.17196,
+        "unrealized_pnl_usd": -54646.87578,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+        "wallet_label": "0xe867fbda",
+        "coin": "XMR",
+        "side": "SHORT",
+        "position_usd": 195028.5,
+        "unrealized_pnl_usd": 4971.5,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "PENDLE",
+        "side": "SHORT",
+        "position_usd": 148483.87814,
+        "unrealized_pnl_usd": 706553.64376,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "ONDO",
+        "side": "LONG",
+        "position_usd": 146353.3575,
+        "unrealized_pnl_usd": 1954.49935,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "ADA",
+        "side": "SHORT",
+        "position_usd": 137216.22635,
+        "unrealized_pnl_usd": 633642.138928,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MON",
+        "side": "SHORT",
+        "position_usd": 134119.275906,
+        "unrealized_pnl_usd": 116560.4816,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "USELESS",
+        "side": "LONG",
+        "position_usd": 113005.400366,
+        "unrealized_pnl_usd": 4177.519518,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "NEAR",
+        "side": "SHORT",
+        "position_usd": 109034.9937,
+        "unrealized_pnl_usd": 51928.170082,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "KAS",
+        "side": "SHORT",
+        "position_usd": 93657.428688,
+        "unrealized_pnl_usd": 448.232042,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "GRASS",
+        "side": "SHORT",
+        "position_usd": 72762.049304,
+        "unrealized_pnl_usd": 611286.865106,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "NOT",
+        "side": "LONG",
+        "position_usd": 72308.87057,
+        "unrealized_pnl_usd": -44823.691921,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "TIA",
+        "side": "SHORT",
+        "position_usd": 70551.080706,
+        "unrealized_pnl_usd": 100919.025548,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "SYRUP",
+        "side": "SHORT",
+        "position_usd": 69744.388608,
+        "unrealized_pnl_usd": 126001.121893,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "AVAX",
+        "side": "SHORT",
+        "position_usd": 69237.81858,
+        "unrealized_pnl_usd": 440026.49227,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "FIL",
+        "side": "SHORT",
+        "position_usd": 62389.47,
+        "unrealized_pnl_usd": 393649.552378,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "CRV",
+        "side": "SHORT",
+        "position_usd": 60689.452872,
+        "unrealized_pnl_usd": 80896.678904,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "STX",
+        "side": "SHORT",
+        "position_usd": 56192.748612,
+        "unrealized_pnl_usd": 34372.09688,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "IMX",
+        "side": "SHORT",
+        "position_usd": 56075.892226,
+        "unrealized_pnl_usd": 37487.591226,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "FARTCOIN",
+        "side": "SHORT",
+        "position_usd": 55454.268804,
+        "unrealized_pnl_usd": 112772.489833,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "TRX",
+        "side": "SHORT",
+        "position_usd": 46491.02422,
+        "unrealized_pnl_usd": 7967.90878,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "GRAM",
+        "side": "LONG",
+        "position_usd": 40641.74415,
+        "unrealized_pnl_usd": -19646.335311,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "KSHIB",
+        "side": "SHORT",
+        "position_usd": 37728,
+        "unrealized_pnl_usd": 148328.179476,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "wallet_label": "0x8af700ba",
+        "coin": "SUI",
+        "side": "SHORT",
+        "position_usd": 36095.267971,
+        "unrealized_pnl_usd": 111554.885781,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "INJ",
+        "side": "SHORT",
+        "position_usd": 34034.1258,
+        "unrealized_pnl_usd": 19886.63316,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "LINK",
+        "side": "LONG",
+        "position_usd": 26761.98876,
+        "unrealized_pnl_usd": -9679.75124,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "BNB",
+        "side": "SHORT",
+        "position_usd": 25626.63519,
+        "unrealized_pnl_usd": 13276.27022,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "EIGEN",
+        "side": "SHORT",
+        "position_usd": 24284.913674,
+        "unrealized_pnl_usd": 34480.663943,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ENA",
+        "side": "LONG",
+        "position_usd": 23882.31606,
+        "unrealized_pnl_usd": -10689.07797,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ZK",
+        "side": "SHORT",
+        "position_usd": 22266.710466,
+        "unrealized_pnl_usd": 43835.820305,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "wallet_label": "NMTD -Thank you Jeff",
+        "coin": "BLUR",
+        "side": "LONG",
+        "position_usd": 21794.93037,
+        "unrealized_pnl_usd": -77931.324319,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "XRP",
+        "side": "LONG",
+        "position_usd": 21076.65516,
+        "unrealized_pnl_usd": -17085.14344,
+        "leverage": 20
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MORPHO",
+        "side": "SHORT",
+        "position_usd": 16415.58624,
+        "unrealized_pnl_usd": 3706.0128,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "NEAR",
+        "side": "SHORT",
+        "position_usd": 16373.5321,
+        "unrealized_pnl_usd": 12628.715826,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "COMP",
+        "side": "LONG",
+        "position_usd": 14807.89882,
+        "unrealized_pnl_usd": -14514.740098,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "DOGE",
+        "side": "LONG",
+        "position_usd": 13957.40074,
+        "unrealized_pnl_usd": -12753.136407,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "XMR",
+        "side": "SHORT",
+        "position_usd": 13902.411594,
+        "unrealized_pnl_usd": 4503.928426,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "POL",
+        "side": "LONG",
+        "position_usd": 12616.832484,
+        "unrealized_pnl_usd": -6382.765062,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "CRV",
+        "side": "LONG",
+        "position_usd": 12540.707016,
+        "unrealized_pnl_usd": -12159.04851,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "SKR",
+        "side": "LONG",
+        "position_usd": 11194.024842,
+        "unrealized_pnl_usd": -3269.323252,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "LINEA",
+        "side": "SHORT",
+        "position_usd": 10031.888528,
+        "unrealized_pnl_usd": 4095.878785,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "ONDO",
+        "side": "SHORT",
+        "position_usd": 9083.844,
+        "unrealized_pnl_usd": 12965.97233,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "SUI",
+        "side": "LONG",
+        "position_usd": 9019.753862,
+        "unrealized_pnl_usd": -7520.316215,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "RSR",
+        "side": "LONG",
+        "position_usd": 8645.944005,
+        "unrealized_pnl_usd": -6397.206798,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MEGA",
+        "side": "SHORT",
+        "position_usd": 7538.728379,
+        "unrealized_pnl_usd": 2312.633994,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MERL",
+        "side": "LONG",
+        "position_usd": 6943.233864,
+        "unrealized_pnl_usd": -2526.293522,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "JUP",
+        "side": "LONG",
+        "position_usd": 6885.91282,
+        "unrealized_pnl_usd": -3603.7858,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "AAVE",
+        "side": "SHORT",
+        "position_usd": 6062.95624,
+        "unrealized_pnl_usd": 4519.84426,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MINA",
+        "side": "LONG",
+        "position_usd": 5808.664746,
+        "unrealized_pnl_usd": -3518.65648,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "FET",
+        "side": "LONG",
+        "position_usd": 4251.433234,
+        "unrealized_pnl_usd": -1902.795576,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "TAO",
+        "side": "SHORT",
+        "position_usd": 2614.5483,
+        "unrealized_pnl_usd": 1313.535753,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "LIT",
+        "side": "SHORT",
+        "position_usd": 1972.877,
+        "unrealized_pnl_usd": 30.657234,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "WLD",
+        "side": "SHORT",
+        "position_usd": 324.063667,
+        "unrealized_pnl_usd": -83.106467,
+        "leverage": 10
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "XPL",
+        "side": "LONG",
+        "position_usd": 197.421848,
+        "unrealized_pnl_usd": 1.4287,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "MNT",
+        "side": "SHORT",
+        "position_usd": 57.235395,
+        "unrealized_pnl_usd": 146.570991,
+        "leverage": 5
+      },
+      {
+        "wallet_address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "wallet_label": "0xfe7ce058",
+        "coin": "AZTEC",
+        "side": "SHORT",
+        "position_usd": 40.08844,
+        "unrealized_pnl_usd": 23.220646,
+        "leverage": 3
+      },
+      {
+        "wallet_address": "0x156115e100141e9330620c253225cc5ee598a31a",
+        "wallet_label": "0x156115e1",
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 0.49228,
+        "unrealized_pnl_usd": 0.026912,
+        "leverage": 40
+      }
+    ],
+    "coin_sides": [
+      {
+        "coin": "BTC",
+        "side": "LONG",
+        "position_usd": 163537498.3444,
+        "position_count": 6,
+        "wallet_count": 6,
+        "dominance_pct": 96.27586622383113,
+        "gross_share_pct": 56.41198365281068
+      },
+      {
+        "coin": "ETH",
+        "side": "SHORT",
+        "position_usd": 24789751.5096,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 74.59895621198132,
+        "gross_share_pct": 8.55118288511279
+      },
+      {
+        "coin": "HYPE",
+        "side": "LONG",
+        "position_usd": 21018360.37444,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 72.16871794474498,
+        "gross_share_pct": 7.25024788721427
+      },
+      {
+        "coin": "ZEC",
+        "side": "SHORT",
+        "position_usd": 18976834.445,
+        "position_count": 4,
+        "wallet_count": 4,
+        "dominance_pct": 100,
+        "gross_share_pct": 6.5460269683163625
+      },
+      {
+        "coin": "SOL",
+        "side": "SHORT",
+        "position_usd": 9749216.13184,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 95.41716122218577,
+        "gross_share_pct": 3.362975627148628
+      },
+      {
+        "coin": "AAVE",
+        "side": "SHORT",
+        "position_usd": 9638452.899680002,
+        "position_count": 3,
+        "wallet_count": 3,
+        "dominance_pct": 100,
+        "gross_share_pct": 3.3247680374202857
+      },
+      {
+        "coin": "ETH",
+        "side": "LONG",
+        "position_usd": 8440943.35315,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 25.40104378801868,
+        "gross_share_pct": 2.9116891433022483
+      },
+      {
+        "coin": "HYPE",
+        "side": "SHORT",
+        "position_usd": 8105560.58884,
+        "position_count": 3,
+        "wallet_count": 3,
+        "dominance_pct": 27.831282055255013,
+        "gross_share_pct": 2.7959994255969756
+      },
+      {
+        "coin": "XMR",
+        "side": "SHORT",
+        "position_usd": 7017730.01835,
+        "position_count": 3,
+        "wallet_count": 3,
+        "dominance_pct": 100,
+        "gross_share_pct": 2.42075410889123
+      },
+      {
+        "coin": "BTC",
+        "side": "SHORT",
+        "position_usd": 6325941.74576,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 3.7241337761688573,
+        "gross_share_pct": 2.1821229134795908
+      },
+      {
+        "coin": "PURR",
+        "side": "LONG",
+        "position_usd": 1568220.98023,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.5409551766190318
+      },
+      {
+        "coin": "PUMP",
+        "side": "SHORT",
+        "position_usd": 1536449.854455,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.5299957804805615
+      },
+      {
+        "coin": "LIT",
+        "side": "SHORT",
+        "position_usd": 1256241.908,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.4333385229412641
+      },
+      {
+        "coin": "XRP",
+        "side": "SHORT",
+        "position_usd": 558449.52,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 96.36312282975294,
+        "gross_share_pct": 0.19263621806673395
+      },
+      {
+        "coin": "SUI",
+        "side": "SHORT",
+        "position_usd": 548574.919817,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 98.38238163171685,
+        "gross_share_pct": 0.18922999142305413
+      },
+      {
+        "coin": "LINK",
+        "side": "SHORT",
+        "position_usd": 539156.88528,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 95.2710556251728,
+        "gross_share_pct": 0.18598125632730267
+      },
+      {
+        "coin": "XPL",
+        "side": "LONG",
+        "position_usd": 488515.018654,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.1685124300264535
+      },
+      {
+        "coin": "SOL",
+        "side": "LONG",
+        "position_usd": 468250,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 4.5828387778142385,
+        "gross_share_pct": 0.16152204609245283
+      },
+      {
+        "coin": "LTC",
+        "side": "SHORT",
+        "position_usd": 422503.14168,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.14574174463351436
+      },
+      {
+        "coin": "PAXG",
+        "side": "LONG",
+        "position_usd": 422393.349672,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.14570387206591848
+      },
+      {
+        "coin": "ZRO",
+        "side": "SHORT",
+        "position_usd": 386673.269268,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.13338229070245664
+      },
+      {
+        "coin": "KPEPE",
+        "side": "SHORT",
+        "position_usd": 363998,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.12556049489281504
+      },
+      {
+        "coin": "ASTER",
+        "side": "SHORT",
+        "position_usd": 353283.81899,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.12186465626186982
+      },
+      {
+        "coin": "STX",
+        "side": "LONG",
+        "position_usd": 294736.719816,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 83.98745227531981,
+        "gross_share_pct": 0.10166893335452924
+      },
+      {
+        "coin": "STRK",
+        "side": "SHORT",
+        "position_usd": 284085,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.09799464060688622
+      },
+      {
+        "coin": "UNI",
+        "side": "SHORT",
+        "position_usd": 277050.79116,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.09556820215631831
+      },
+      {
+        "coin": "CHIP",
+        "side": "SHORT",
+        "position_usd": 267239.2131,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0921837148874512
+      },
+      {
+        "coin": "ENA",
+        "side": "SHORT",
+        "position_usd": 241378.17196,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 90.99665531106189,
+        "gross_share_pct": 0.08326299245496023
+      },
+      {
+        "coin": "PENDLE",
+        "side": "SHORT",
+        "position_usd": 148483.87814,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.05121926280601223
+      },
+      {
+        "coin": "ONDO",
+        "side": "LONG",
+        "position_usd": 146353.3575,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 94.1559395612253,
+        "gross_share_pct": 0.05048434331212008
+      },
+      {
+        "coin": "ADA",
+        "side": "SHORT",
+        "position_usd": 137216.22635,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.04733250536494851
+      },
+      {
+        "coin": "MON",
+        "side": "SHORT",
+        "position_usd": 134119.275906,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.04626421754356718
+      },
+      {
+        "coin": "NEAR",
+        "side": "SHORT",
+        "position_usd": 125408.5258,
+        "position_count": 2,
+        "wallet_count": 2,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.04325945901688021
+      },
+      {
+        "coin": "USELESS",
+        "side": "LONG",
+        "position_usd": 113005.400366,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.038981021861426886
+      },
+      {
+        "coin": "KAS",
+        "side": "SHORT",
+        "position_usd": 93657.428688,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.03230697173186065
+      },
+      {
+        "coin": "GRASS",
+        "side": "SHORT",
+        "position_usd": 72762.049304,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0250991459294437
+      },
+      {
+        "coin": "NOT",
+        "side": "LONG",
+        "position_usd": 72308.87057,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.024942822691085414
+      },
+      {
+        "coin": "TIA",
+        "side": "SHORT",
+        "position_usd": 70551.080706,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.02433647604840767
+      },
+      {
+        "coin": "SYRUP",
+        "side": "SHORT",
+        "position_usd": 69744.388608,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.024058208972624277
+      },
+      {
+        "coin": "AVAX",
+        "side": "SHORT",
+        "position_usd": 69237.81858,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0238834684976394
+      },
+      {
+        "coin": "FIL",
+        "side": "SHORT",
+        "position_usd": 62389.47,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.02152114222962884
+      },
+      {
+        "coin": "CRV",
+        "side": "SHORT",
+        "position_usd": 60689.452872,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 82.87494246198553,
+        "gross_share_pct": 0.020934724194590346
+      },
+      {
+        "coin": "STX",
+        "side": "SHORT",
+        "position_usd": 56192.748612,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 16.012547724680186,
+        "gross_share_pct": 0.019383593660158203
+      },
+      {
+        "coin": "IMX",
+        "side": "SHORT",
+        "position_usd": 56075.892226,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.01934328424731103
+      },
+      {
+        "coin": "FARTCOIN",
+        "side": "SHORT",
+        "position_usd": 55454.268804,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.019128856298522064
+      },
+      {
+        "coin": "TRX",
+        "side": "SHORT",
+        "position_usd": 46491.02422,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.016037000228399746
+      },
+      {
+        "coin": "GRAM",
+        "side": "LONG",
+        "position_usd": 40641.74415,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.01401930095434912
+      },
+      {
+        "coin": "KSHIB",
+        "side": "SHORT",
+        "position_usd": 37728,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.013014209834438998
+      },
+      {
+        "coin": "INJ",
+        "side": "SHORT",
+        "position_usd": 34034.1258,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.011740014172309531
+      },
+      {
+        "coin": "LINK",
+        "side": "LONG",
+        "position_usd": 26761.98876,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 4.728944374827199,
+        "gross_share_pct": 0.009231502791283342
+      },
+      {
+        "coin": "BNB",
+        "side": "SHORT",
+        "position_usd": 25626.63519,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.008839864496217095
+      },
+      {
+        "coin": "EIGEN",
+        "side": "SHORT",
+        "position_usd": 24284.913674,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.008377039926968642
+      },
+      {
+        "coin": "ENA",
+        "side": "LONG",
+        "position_usd": 23882.31606,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 9.003344688938117,
+        "gross_share_pct": 0.008238164560465236
+      },
+      {
+        "coin": "ZK",
+        "side": "SHORT",
+        "position_usd": 22266.710466,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0076808641414128215
+      },
+      {
+        "coin": "BLUR",
+        "side": "LONG",
+        "position_usd": 21794.93037,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.007518124394671521
+      },
+      {
+        "coin": "XRP",
+        "side": "LONG",
+        "position_usd": 21076.65516,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 3.636877170247055,
+        "gross_share_pct": 0.007270356574966906
+      },
+      {
+        "coin": "MORPHO",
+        "side": "SHORT",
+        "position_usd": 16415.58624,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.005662528728866876
+      },
+      {
+        "coin": "COMP",
+        "side": "LONG",
+        "position_usd": 14807.89882,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.005107959670552948
+      },
+      {
+        "coin": "DOGE",
+        "side": "LONG",
+        "position_usd": 13957.40074,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.004814581795316851
+      },
+      {
+        "coin": "POL",
+        "side": "LONG",
+        "position_usd": 12616.832484,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0043521550411562285
+      },
+      {
+        "coin": "CRV",
+        "side": "LONG",
+        "position_usd": 12540.707016,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 17.12505753801448,
+        "gross_share_pct": 0.004325895689632245
+      },
+      {
+        "coin": "SKR",
+        "side": "LONG",
+        "position_usd": 11194.024842,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.003861359949790894
+      },
+      {
+        "coin": "LINEA",
+        "side": "SHORT",
+        "position_usd": 10031.888528,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.003460482992448403
+      },
+      {
+        "coin": "ONDO",
+        "side": "SHORT",
+        "position_usd": 9083.844,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 5.844060438774689,
+        "gross_share_pct": 0.003133456634841753
+      },
+      {
+        "coin": "SUI",
+        "side": "LONG",
+        "position_usd": 9019.753862,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 1.617618368283151,
+        "gross_share_pct": 0.0031113488500598896
+      },
+      {
+        "coin": "RSR",
+        "side": "LONG",
+        "position_usd": 8645.944005,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.002982403771678326
+      },
+      {
+        "coin": "MEGA",
+        "side": "SHORT",
+        "position_usd": 7538.728379,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.002600471612837844
+      },
+      {
+        "coin": "MERL",
+        "side": "LONG",
+        "position_usd": 6943.233864,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.002395056786357047
+      },
+      {
+        "coin": "JUP",
+        "side": "LONG",
+        "position_usd": 6885.91282,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0023752839891097743
+      },
+      {
+        "coin": "MINA",
+        "side": "LONG",
+        "position_usd": 5808.664746,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.002003689086682366
+      },
+      {
+        "coin": "FET",
+        "side": "LONG",
+        "position_usd": 4251.433234,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0014665247085555446
+      },
+      {
+        "coin": "TAO",
+        "side": "SHORT",
+        "position_usd": 2614.5483,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.0009018840171351718
+      },
+      {
+        "coin": "WLD",
+        "side": "SHORT",
+        "position_usd": 324.063667,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.00011178521421903532
+      },
+      {
+        "coin": "MNT",
+        "side": "SHORT",
+        "position_usd": 57.235395,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.00001974325276948157
+      },
+      {
+        "coin": "AZTEC",
+        "side": "SHORT",
+        "position_usd": 40.08844,
+        "position_count": 1,
+        "wallet_count": 1,
+        "dominance_pct": 100,
+        "gross_share_pct": 0.000013828439622967494
+      }
+    ],
+    "wallets": [
+      {
+        "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+        "label": "NMTD -Thank you Jeff",
+        "exposure_usd": 112595652.83038002,
+        "position_count": 15,
+        "share_pct": 38.83968014154503,
+        "position_count_share_pct": 15.789473684210526
+      },
+      {
+        "address": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
+        "label": "0x5d2822d7",
+        "exposure_usd": 72837490.84528,
+        "position_count": 1,
+        "share_pct": 25.125169361601557,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0x3f35bbc704ac31f777dbb30a742834cdbeb33fcd",
+        "label": "0x3f35bbc7",
+        "exposure_usd": 28075620.90364,
+        "position_count": 1,
+        "share_pct": 9.684637979011153,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+        "label": "0x8af700ba",
+        "exposure_usd": 24980276.854367003,
+        "position_count": 21,
+        "share_pct": 8.616904280775866,
+        "position_count_share_pct": 22.105263157894736
+      },
+      {
+        "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
+        "label": "0x77375a8c",
+        "exposure_usd": 15578341.955196,
+        "position_count": 2,
+        "share_pct": 5.373722727882884,
+        "position_count_share_pct": 2.1052631578947367
+      },
+      {
+        "address": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
+        "label": "0xfe7ce058",
+        "exposure_usd": 15357732.048223,
+        "position_count": 49,
+        "share_pct": 5.297623713333936,
+        "position_count_share_pct": 51.578947368421055
+      },
+      {
+        "address": "0x99b807575a97d8bc68e758fea7ae311a828ec23b",
+        "label": "0x99b80757",
+        "exposure_usd": 12307000,
+        "position_count": 1,
+        "share_pct": 4.245278849460368,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0xdf6097a9e585e3d72556d19fa147562ffef5d3c7",
+        "label": "0xdf6097a9",
+        "exposure_usd": 5662300,
+        "position_count": 1,
+        "share_pct": 1.953200814926419,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+        "label": "0xb8ebd6ed",
+        "exposure_usd": 1251321.8146,
+        "position_count": 1,
+        "share_pct": 0.4316413450385754,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0xf02d028ffeddc120a3ec59602a6617303ca55eb3",
+        "label": "0xf02d028f",
+        "exposure_usd": 1057740.69544,
+        "position_count": 1,
+        "share_pct": 0.36486586516331615,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+        "label": "0xe867fbda",
+        "exposure_usd": 195028.5,
+        "position_count": 1,
+        "share_pct": 0.06727475144974253,
+        "position_count_share_pct": 1.0526315789473684
+      },
+      {
+        "address": "0x156115e100141e9330620c253225cc5ee598a31a",
+        "label": "0x156115e1",
+        "exposure_usd": 0.49228,
+        "position_count": 1,
+        "share_pct": 1.6981115397841468e-7,
+        "position_count_share_pct": 1.0526315789473684
+      }
+    ]
+  }
+}
